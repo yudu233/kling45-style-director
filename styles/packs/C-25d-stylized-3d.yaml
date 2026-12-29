@@ -1,0 +1,136 @@
+pack: C
+category_name: 2.5D 三渲二与风格化 3D
+styles:
+  - id: S22
+    name_zh: 蜘蛛侠平行宇宙美漫网点 2.5D
+    name_en: Spider-Verse Comic Halftone 2.5D
+    status: verified
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "55% 午夜靛蓝与潮湿深蓝影调(#141228)，30% 霓虹青(#26CBE0)与街头洋红(#B8329E)，15% 聚焦亮色主角红/黄(#E62B3E / #F5C518)"
+      surface_material: "印刷本戴网点阴影、粗粝手绘速写排线纹理、微弱 CMYK 错版色散边缘、强烈都市霓虹冷暖反光与街头涂鸦质感"
+      character_form: "立体雕塑感 2.5D 角色轮廓，面部保留清晰块面光影与手绘墨线折边，发丝与衣褶带印刷网点"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，主角与关键动作按每 2 帧一换（12fps 一拍二抽帧手感），背景镜头保持丝滑追踪"
+      acting_style: "都市极限跑酷、贴墙跃行、潮酷物理微表情与喜剧反转"
+    camera_grammar:
+      preferred: ["16mm 极低角度仰拍冲刺", "贴身跟拍高速横移", "前景遮挡自然切场", "特写推进放大慌乱微表情"]
+      avoid_patterns: ["避免在立体人脸上加 2D 平面额头黑线或漫画汗滴"]
+    audio_dna: "高能都市嘻哈鼓点、黑胶搓碟切音、电子贝斯叠加真实雨声、鞋底急刹与护栏摩擦"
+    first_frame_template: "16:9 stylized comic halftone 2.5D animated action frame, bold Ben-Day dot shading in shadows, rough hand-inked crosshatching, subtle CMYK chromatic aberration at frame edges, dramatic low-angle 16mm lens, wet neon midnight-indigo urban environment (#141228) illuminated by electric cyan (#26CBE0) and magenta (#B8329E) reflections, high-contrast crimson and yellow focal protagonist mid-sprint, clean expressive face without 2D forehead symbols, blank geometric signs, zero text"
+    kling45_guardrails:
+      - "2.5D 立体人脸严禁写任何平面漫画情绪符号（如额头黑线/汗滴），全部改写为物理微演技"
+      - "单主角直接用高冲击力单首帧即可稳撑 30–45 秒；高速奔跑锁死鞋、包颜色防串色"
+
+  - id: S23
+    name_zh: 双城之战厚涂油画三渲二
+    name_en: Arcane Impasto Painterly 3D
+    status: ready
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / General Image 3
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "55% 阴郁深青灰与暗铁影调(#121E26)，25% 琥珀钨丝暖金(#E2A248)，20% 工业冷青(#289EB3)与暗红/洋红点缀(#D6336C)"
+      surface_material: "3D 雕塑立体块面表面包裹清晰可见的 2D 厚涂油画笔刷贴图，皮肤衣物呈现硬边色面过渡，烟雾火星水花全为手绘 2D 笔触粒子"
+      character_form: "写实骨相叠加硬朗雕塑刻面，深邃眼神微光、清晰鼻梁颧骨笔触阴影，极适合近景深沉演技"
+    motion_physics:
+      fps_feel: "24fps 沉稳电影质感，力量感沉重真实；近景微表情克制精准，搏杀时镜头受击震颤"
+      acting_style: "克制凝视、手指微颤等电影级演技，或无武器贴身硬核肉搏"
+    camera_grammar:
+      preferred: ["中近景双人越肩对切", "极近特写凝视瞳孔与旧物", "手持微晃跟拍", "低角度强侧逆光轮廓推进"]
+      avoid_patterns: ["避免光滑塑料 3D 光泽", "避免夸张 Q 弹卡通形变"]
+    audio_dna: "空气纵深感电影实景音（雨声、钟表滴答、呼吸声、木地板吱呀）配深沉大提琴与工业低音"
+    first_frame_template: "16:9 impasto painterly 3D animated cinema still, sculptural 3D forms wrapped in visible hand-painted oil brush textures, sharp chiseled facial light planes, 2D hand-painted dust motes and warm amber tungsten lamp light (#E2A248) cutting through moody dark teal shadows (#121E26) with subtle crimson accents (#D6336C), shallow 50mm depth of field, weathered brass and heavy fabric, zero text"
+    kling45_guardrails:
+      - "双角色剧情或关键微距道具优先用多图参考锁死细节；人脸禁用平面漫画符号"
+
+  - id: S24
+    name_zh: 梦工厂绘本手绘 3D（荒野机器人 / 柔和绘本 3D）
+    name_en: DreamWorks Painterly Storybook 3D
+    status: verified
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "55% 朦胧淡雾绿与柔和云雾天灰(#8FA48B / #D8DDD5)，30% 温润奶油米白与低饱和苔藓绿(#EDE5D5 / #5B6E52)，15% 复古浅棕木质与暖杏腮红点缀(#8E6D53 / #D89A82)"
+      surface_material: "无黑轮廓线的柔和风格化立体 3D 渲染体积感，表面铺满细腻可见的哑光手绘水粉笔触与绘本肌理，柔焦空气透视与低饱和复古胶片细腻颗粒"
+      character_form: "灵动讨喜童话绘本 3D 比例，圆润立体五官配柔和晕染腮红，发丝、宠物绒毛与织物边缘带蓬松干笔毛边"
+    motion_physics:
+      fps_feel: "24fps 轻盈流畅呼吸感律动，注重高空微风吹拂发辫、绒毛轻颤、云雾漫过田野与布料自然鼓动"
+      acting_style: "奇幻飞行旅途、萌宠陪伴冒险、温柔童话成长与高审美温情片"
+    camera_grammar:
+      preferred: ["贴近飞行/奔跑主体的舒缓侧向跟拍", "透过薄雾缓缓拉远展现田野风车纵深", "柔和浅景深推进拍萌宠微表情"]
+      avoid_patterns: ["避免生硬纯黑 2D 描边（会退化成平面 2D 插画）", "避免高饱和霓虹刺眼光效"]
+    audio_dna: "柔和旷远高空微风、布料轻拂、宠物呼噜配温暖空灵的凯尔特竖琴、木笛与柔美弦乐"
+    first_frame_template: "16:9 lineless soft stylized painterly storybook 3D CGI animated film still, sculptural 3D volume and soft ambient occlusion wrapped in visible delicate matte gouache brushstrokes with zero dark ink outlines, misty pastel sage-green (#8FA48B) and warm cream diffused daylight (#EDE5D5), desaturated nostalgic film color grading with fine organic grain, expressive storybook character beside a fluffy companion high above foggy rolling green meadows and a distant windmill, zero text"
+    kling45_guardrails:
+      - "生图词务必强调“无黑轮廓线的风格化 3D 体积渲染”，视频词开头锁死“保持起始帧的原貌：柔和风格化 3D 渲染、哑光绘感笔触与低饱和颗粒感”"
+      - "薄雾控制在远景与低层云海，前景主角面部与萌宠保持清透聚焦"
+
+  - id: S25
+    name_zh: 皮克斯 / 迪士尼合家欢软光 3D
+    name_en: Pixar / Disney Soft-Light Family 3D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "50% 高饱和暖橘金日落与清透靛蓝天空(#EC7428 / #1C3468)，35% 鲜明温暖织物与角色主色(#F5D48A / #D63B3A)，15% 柔和电影变形宽银幕散景光斑"
+      surface_material: "圆润讨喜卡通雕塑比例叠加极细腻的写实织物毛线纹理、蓬松绒毛与皮肤次表面散射、物理全局暖冷软光与电影级景深"
+      character_form: "大眼圆颊、亲和力满分的合家欢 3D 角色与萌宠，肢体弹性自然、微表情极富感染力"
+    motion_physics:
+      fps_feel: "24fps 丝滑电影级表演动画，讲究精准的预备动作、挤压拉伸与温暖动人的眼神交流"
+      acting_style: "合家欢奇幻温情、萌宠互动搞笑、品牌形象角色故事片"
+    camera_grammar:
+      preferred: ["温暖低机位平视孩童与萌宠视角", "柔美浅景深缓推捕捉动容微笑", "金色逆光环绕跟拍奔跑"]
+      avoid_patterns: ["避免恐怖谷写实人脸比例", "避免暗黑脏乱阴郁光影"]
+    audio_dna: "真实温馨生活拟音（脚步、笑声、布料、微风）配灵动欢快管弦乐与钢琴主旋律"
+    first_frame_template: "16:9 charming theatrical family-friendly 3D animated film still, joyful round-cheeked child in a knitted orange vest holding a glowing paper kite beside a fluffy golden puppy on a cobblestone plaza at golden sunset, appealing stylized cartoon proportions with tactile fabric weave, soft fuzzy fur, gentle skin subsurface scattering, warm-cool global illumination (#EC7428, #1C3468, #F5D48A), anamorphic cinematic bokeh, zero text"
+    kling45_guardrails:
+      - "坚持大眼圆脸卡通比例，绝不往写实人类五官靠拢，避免恐怖谷效应"
+
+  - id: S26
+    name_zh: 泡泡玛特盲盒磨砂 PVC 潮玩 3D
+    name_en: Blind-Box Matte Vinyl Toy 3D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    recommended_engine: E4-冷面中轴横移引擎 / E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "55% 奶油柔粉/薄荷绿/暖米高颜值桌面棚拍背景(#F3EEE6)，35% 磨砂潮玩主色撞色(#FF6B57 / #4CC9B0)，10% 局部清漆亮面高光"
+      surface_material: "触感温润的微磨砂哑光 PVC 软胶材质、圆润 Q 萌倒角、柔和柔光箱棚拍漫反射与微距移轴浅景深"
+      character_form: "二头身至三头身圆润潮玩手办比例，大头小身、极简传神豆豆眼或亮面圆眼，手脚短萌干脆"
+    motion_physics:
+      fps_feel: "轻快利落弹跳动感，带轻微手办软胶碰撞弹性，适合职场吐槽、萌趣科普与品牌商单"
+      acting_style: "呆萌反差、干脆小短手动作、夸张情绪变脸"
+    camera_grammar:
+      preferred: ["桌面微距平视中景", "柔和横向移轴扫过工位展架", "特写推进拍呆滞眼神反转"]
+      avoid_patterns: ["避免脏乱写实暗黑废土光影", "避免拉长写实人体比例"]
+    audio_dna: "清脆软胶轻磕声、Q 弹波普音效、敲键盘/咖啡机萌感拟音配轻快都市电子小调"
+    first_frame_template: "16:9 collectible designer blind-box 3D vinyl toy photography still, adorable chibi matte frosted PVC figurine wearing oversized headphones and holding a tiny unlabelled coral-red coffee cup (#FF6B57) on a clean pastel miniature studio desk diorama (#F3EEE6) with mint-teal accents (#4CC9B0), smooth rounded bevels, soft studio softbox lighting, macro tilt-shift shallow depth of field, clean blank unlabelled surfaces, zero text"
+    kling45_guardrails:
+      - "所有手办底座、包装盒、水杯声明纯素面色块无印刷字母，杜绝乱码且永不崩脸"
+
+  - id: S27
+    name_zh: 二次元卡通渲染 3D（原神 / 3D 乙游风）
+    name_en: Anime Toon-Shaded 3D Game Art
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Style Image Niji 8
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 澄澈碧蓝奇幻晴空与浮空云瀑(#4B9CE8 / #D8EEFF)，30% 精致华丽二次元蓝金/白银幻想服饰，15% 通透魔法光尘与清亮轮廓高光边"
+      surface_material: "次世代非写实卡通着色（Toon Shader）3D 渲染，光滑干净的二次元动漫面部配精细立体飘逸布料、金属配饰与明亮通透的奇幻光效"
+      character_form: "精致修长的高颜值二次元游戏 3D 建模比例，层次分明发丝与清澈大眼"
+    motion_physics:
+      fps_feel: "24fps 丝滑流畅游戏过场动画质感，大招连段、披风飞扬与轻盈跃空极富商业大片观感"
+      acting_style: "二次元奇幻冒险、炫酷技能连招、高颜值主角登场宣发"
+    camera_grammar:
+      preferred: ["低角度环绕推近展现人物华丽登场", "高速丝滑跟拍凌空斩击与跳跃", "广角俯冲展露奇幻浮空浮岛"]
+      avoid_patterns: ["避免画面出现任何游戏血条/技能栏/UI 图标", "避免过度油腻写实皮肤毛孔"]
+    audio_dna: "清澈水晶风铃、魔法光尘音效、轻盈剑风配宏大清澈的幻想交响与凯尔特笛声"
+    first_frame_template: "16:9 polished stylized anime-proportion 3D toon-shaded animation still, graceful fantasy adventurer with silver-white layered hair and fluttering blue-and-gold trimmed cloak standing on a floating sunlit stone terrace overlooking crystal waterfalls and bright clouds, crisp cel-shaded anime face on clean 3D geometry, luminous specular rim highlights, vibrant sapphire sky and soft magical motes, zero UI, zero HUD, zero text"
+    kling45_guardrails:
+      - "必须显式声明“纯净电影画面，无游戏血条、无小地图、无技能按钮和字幕文字”"

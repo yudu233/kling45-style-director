@@ -1,0 +1,39 @@
+# 新增爆款拆解标准模板（复制此块追加到 cases-v1.yaml，并同步更新 index.yaml）
+# 注意：严禁保留任何三方博主名、账号链接、版权 IP/品牌名或直接抄袭他人原提示词
+- id: VC-XXX
+  name: "<原创抽象母题命名，如：双阵营食物拟人近身交锋>"
+  collected_date: "YYYY-MM-DD"
+  source_channel: "<自测沉淀 / 原创赛道结构提炼>"
+  observed_metrics: "<如：高完播率 / 评论区互动特点>"
+  track: "<所属流量赛道>"
+  duration: "45s"
+  aspect_ratio: "16:9 / 9:16"
+
+  # 1. 前 3 秒留人钩子
+  hook_0_3s: "<第 0–3 秒最抓眼的画面构图、物理悬念或冲突>"
+
+  # 2. 完整节奏骨架（只留可复用节拍，不写死具体版权剧情）
+  pacing_skeleton:
+    - "0–8s：<开场立冲突/立悬念>"
+    - "8–18s：<动作或奇观第一次升级 + 环境战损/换景>"
+    - "18–32s：<进入全新立体战场或高能爆发段>"
+    - "32–40s：<终极高潮对撞 + 冲击帧静音或机制大反转>"
+    - "40–45s：<情绪余韵/爆笑破功/定格收尾>"
+
+  # 3. 底层传播心理
+  viral_psychology: "<评论区互动点 / 收藏转发理由 / 感官爽点>"
+
+  # 4. 推荐 Skill 组合（仅引用 styles/index.yaml 中的 S01–S50 有效 ID）
+  recommended_styles: [S07, S14]
+  recommended_engine: E1-零站桩贴身肉搏引擎
+  recommended_input_mode: single_first_frame
+
+  # 5. 零侵权原创翻拍方向（至少 3 个）
+  remix_ideas:
+    - "<方向 1>"
+    - "<方向 2>"
+    - "<方向 3>"
+
+  # 6. 翻拍防翻车与脱敏要点
+  pitfalls:
+    - "<实测发现最容易翻车或触发审核的点>"

@@ -1,0 +1,222 @@
+pack: E
+category_name: 绘本、奇幻插画与艺术平面
+styles:
+  - id: S34
+    name_zh: 治愈系水彩蜡笔绘本风（法式绘本 / 艾特熊风）
+    name_en: French Cozy Watercolor & Crayon Storybook
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    recommended_engine: E3-单动线一镜到底引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "55% 裸露冷压水彩纸暖白底色与留白(#F4EFE6)，30% 透明水洗天蓝(#89AFC4)、暖杏橘(#E5A972)与柔草绿(#8EB086)，15% 松动焦茶炭笔蜡笔线(#564D47)"
+      surface_material: "真实可见的粗糙冷压水彩纸纤维颗粒、参差晕染透明水彩边缘、松动不强求闭合的炭笔与油画棒手绘线条"
+      character_form: "圆润拙朴、温暖亲切的童书小熊/小狐狸与孩童造型，靠温柔肢体小动作传递治愈力"
+    motion_physics:
+      fps_feel: "24fps 输出但角色采用温柔一拍三手绘绘本节拍（每 3 帧重绘一格，每秒 8 张笔触），保留自然纸笔微颤"
+      acting_style: "睡前故事、生活哲理轻散文、亲子温情日常与小红书治愈短片"
+    camera_grammar:
+      preferred: ["平稳柔和绘本翻页式横移", "固定温馨全景看小小身影走过季节", "暖灯茶杯温柔近景微推"]
+      avoid_patterns: ["避免高频剧烈晃动", "避免高饱和荧光霓虹与塑料 3D 光泽"]
+    audio_dna: "翻书纸沙声、铅笔轻划、雨滴敲窗、热茶轻响配温暖原声木吉他或八音盒"
+    first_frame_template: "16:9 heartwarming hand-painted picture book animation still, small round bear in a knitted scarf sharing warm tea with a tiny orange fox under a glowing paper lantern beside an autumn creek, exposed textured cold-press watercolor paper grain with generous warm cream margins (#F4EFE6), loose charcoal pencil and oil-crayon outlines (#564D47), transparent soft watercolor washes in sky blue (#89AFC4), warm apricot (#E5A972), and sage green (#8EB086), zero text"
+    kling45_guardrails:
+      - "显式写明“每 3 帧重绘一格手绘轮廓与水彩纸纹微颤”，避免滑成光滑廉价 Flash 补间"
+
+  - id: S35
+    name_zh: 逆光绘本奇幻 2.5D（童话巨兽微光风）
+    name_en: Backlit Storybook Fantasy 2.5D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "50% 幽深冷青绿奇幻森林阴影与雾岚，35% 奶油金与暖琥珀逆光光柱/提灯光晕，15% 暖红丝带与清透白野花前景点缀"
+      surface_material: "浓郁厚实的 2D 水粉绘本笔触叠加电影级立体体积逆光，半透明发光生物翼膜与波光粼粼溪水构成丰富 2.5D 景深"
+      character_form: "温柔童话少女比例（约 1:4.5）骑乘或偶遇巨大发光蜗牛、巨蛾等温柔灵兽，形成梦幻尺度反差"
+    motion_physics:
+      fps_feel: "24fps 轻盈梦幻的慢推进呼吸感，溪水泛涟漪、巨兽羽翼/触角缓动、林间金光尘粒闪烁"
+      acting_style: "童话森林奇遇、巨兽治愈互动、极具电影情绪感的奇幻微故事"
+    camera_grammar:
+      preferred: ["贴近溪面缓慢前推拉近人与巨兽距离", "穿过前景野花与树冠逆光柔和摇镜", "温馨对视暖光近景"]
+      avoid_patterns: ["避免剧烈动作乱剪", "避免生硬冰冷机械感"]
+    audio_dna: "潺潺森林溪流、柔和虫鸣、轻盈羽翼振风、灯笼微晃配空灵温柔钢琴与童话竖琴"
+    first_frame_template: "16:9 enchanting 2.5D painterly digital storybook fantasy film still, young cloaked girl holding a warm glowing brass lantern riding a giant gentle glowing shell snail across a sparkling woodland stream toward a colossal luminous moth, rich tactile gouache-like brushwork with deep dimensional lighting, golden sunlight streaming diagonally through cool emerald forest shadows, warm butter-cream luminescence and crisp white wildflowers, zero text"
+    kling45_guardrails:
+      - "视频词里明确锁定“保持浓郁手绘笔触与林间冷青/暖金逆光对比”，防止中段变普通 3D"
+
+  - id: S36
+    name_zh: 有机生物发光奇幻动画（雨林光翼·风格化版）
+    name_en: Stylized Organic Bioluminescent Fantasy
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 深翠绿雨林苔岩与青灰水雾纵深，35% 香槟象牙白与浅桃金有机生物发光膜翼，15% 斜穿树冠的强烈丁达尔光束与晶莹水珠反光"
+      surface_material: "高预算风格化奇幻动画质感（去真人摄影感），细腻的半透明叶脉状生物发光翼膜、湿润苔藓水珠、纤细丝状发光触须与柔和电影景深"
+      character_form: "风格化动画探险者伫立溪中仰望 6 倍以上体型的宏伟荧光森林灵兽，震撼与温柔并存"
+    motion_physics:
+      fps_feel: "24fps 宏大空灵的电影级慢律动，巨大光翼如丝绸般缓缓舒展透光、水花微溅、发光孢子随气流升腾"
+      acting_style: "奇幻生态奇观展示、巨型温柔神兽降临、高审美自然科幻短片"
+    camera_grammar:
+      preferred: ["低角度大仰拍突出光翼遮天蔽日的巨物尺度", "缓慢推进穿梭雨林水雾与光束", "特写光翼叶脉发光流动"]
+      avoid_patterns: ["避免写实真人摄影皮肤（坚持风格化动画人物比例）", "避免杂乱廉价满屏光球"]
+    audio_dna: "深邃雨林瀑布流水、湿润空气回声、巨大轻盈翼膜振风与空灵和声弦乐"
+    first_frame_template: "16:9 high-budget stylized 3D/2.5D animated fantasy film still (NOT live-action photography), stylized animated young explorer standing ankle-deep in a misty rainforest creek gazing up in awe at a colossal ethereal bioluminescent forest spirit with sweeping translucent veined membrane wings glowing in champagne-ivory and pale peach-gold, deep emerald mossy boulders, cascading water sparkles, volumetric golden sunbeams, painterly cinematic animated textures, zero text"
+    kling45_guardrails:
+      - "明确声明风格化动画比例与手绘质感，避免人物滑向真人实拍风格"
+
+  - id: S37
+    name_zh: 梦幻繁花装饰艺术插画风
+    name_en: Dreamy Floral Decorative Art Illustration
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "40% 浓郁宝石钴蓝晴空衬底，45% 奶白玉兰、柔粉玫瑰、天鹅绒羽与清新鼠尾草绿叶，15% 温润棕灰有机细线与蜜桃腮红"
+      surface_material: "干净纤细的暖棕灰有机轮廓线叠加丝绒感彩铅/水粉柔和晕染，高度装饰性的植物花瓣层次与柔美无压迫漫射光"
+      character_form: "修长优雅的唯美女性艺术插画比例，温柔指尖、含情杏眼与繁花灵禽相映成趣"
+    motion_physics:
+      fps_feel: "24fps 极其柔美舒缓的动态插画节拍，花瓣轻颤飘落、发带随风舞动、天鹅温柔低首轻触指尖"
+      acting_style: "浪漫女性向情绪短片、美妆/香氛/花艺品牌美学片、诗意插画动效"
+    camera_grammar:
+      preferred: ["极其平稳柔美的慢推构图", "花枝轻拂前景展现装饰画框感", "微距特写花瓣与温柔微笑"]
+      avoid_patterns: ["避免硬朗暗黑强阴影", "避免快节奏动作硬切"]
+    audio_dna: "轻柔微风拂过花丛、羽翼轻响配浪漫法式独奏钢琴、竖琴或轻柔大提琴"
+    first_frame_template: "16:9 romantic decorative 2D art illustration still in gouache and soft colored-pencil finish, graceful young woman with a rose-pink hair ribbon gently touching the beak of a flower-adorned white swan surrounded by lush blooming ivory magnolias, blush pink roses, and verdant botanical foliage against a rich cobalt-blue sky backdrop, clean delicate warm brownish-grey organic outlines, silky petal gradients, diffused beauty lighting, zero text"
+    kling45_guardrails:
+      - "适合 15–30 秒情绪美学微片，动作幅度小而柔美，切忌写剧烈转身防花瓣穿模"
+
+  - id: S38
+    name_zh: 高彩植物童话水粉（风中的信风）
+    name_en: Vibrant Botanical Fairy-Tale Gouache
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "50% 高饱和明艳天蓝晴空与翠绿鲜草山坡，35% 奶白亚麻裙、亮钴蓝马甲与漫山雏菊/薰衣草碎花，15% 斑驳阳光树影与橘猫暖色点缀"
+      surface_material: "爽朗明快的不透明水粉厚涂笔触（云朵、草坡、苹果树斑驳光影与湖面碎光点），人物与前景花草采用纤细暖色手绘轮廓线"
+      character_form: "轻盈活泼的童话绘本少年少女与小猫，奔跑伸手追风的姿态充满夏日自由生命力"
+    motion_physics:
+      fps_feel: "24fps 明快轻盈的童话微风动态，信封随风翻飞、长辫与裙摆飞扬、满山野花成浪起伏"
+      acting_style: "夏日治愈童话、轻快成长冒险、田园生活好物短片"
+    camera_grammar:
+      preferred: ["跟随追风少女与小猫轻快横向滑轨跟拍", "低角度穿过野花丛仰拍蓝天白云", "轻盈拉远展露整个童话花海与湖泊"]
+      avoid_patterns: ["避免灰暗低饱和阴郁滤镜"]
+    audio_dna: "欢快夏日微风、纸信封扑簌声、草地奔跑声、清脆鸟鸣配明快手风琴与弦乐小调"
+    first_frame_template: "16:9 bright sunlit 2D botanical fairy-tale gouache animation still, cheerful braided white-haired girl in a cream linen dress and cobalt-blue vest reaching happily toward a fluttering blank white paper envelope in the wind on a flower-covered emerald hillside beside a playful orange tabby cat and a shimmering turquoise lake, high-saturation sunny cerulean sky, crisp opaque gouache brushstrokes, dappled apple-tree foliage, daisies and lavender wildflowers, zero text"
+    kling45_guardrails:
+      - "信封与信纸必须显式声明“纯白素面无字信封”，避免飞舞过程长出乱码字母"
+
+  - id: S39
+    name_zh: 现代艺术水粉撞色插画（水果叛逃 / Editorial Gouache）
+    name_en: Modern Editorial Gouache Color-Block
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "40% 温润米白画纸留白底色，50% 高饱和现代时尚撞色大色块（钴蓝、梅子紫、芥末黄、橘红、森林绿），10% 干脆极简细铅笔发丝与动势线"
+      surface_material: "鲜明干笔水粉与蜡质彩铅颗粒覆盖大面积无描边平面色块，仅有极简地面柔影，呈现杂志编辑插画级时髦轻盈感"
+      character_form: "时尚插画夸张修长比例（大长腿阔腿裤、流线型腊肠犬、跳跃水果），充满灵动幽默感"
+    motion_physics:
+      fps_feel: "24fps 输出配一拍二 12fps 俏皮平面弹跳节拍，水果连环弹跳、小狗飞扑、长衣摆随步幅干脆甩动"
+      acting_style: "生活美食脑洞、时尚穿搭趣味短片、高审美品牌社交媒体广告"
+    camera_grammar:
+      preferred: ["纯粹平面横向追踪横移", "固定米白画纸舞台看角色与水果串场追逐", "俏皮节奏踩点硬切"]
+      avoid_patterns: ["避免写实三维立体阴影", "避免脏乱背景破坏杂志插画高级留白"]
+    audio_dna: "俏皮水果弹跳波普声、轻快脚步、小狗轻吠配摩登法式放克或轻快爵士鼓点"
+    first_frame_template: "16:9 playful flat-graphic modern gouache and waxy colored-pencil editorial illustration still on warm off-white textured paper, chic woman with elongated fashion-editorial proportions wearing a cobalt-blue coat, plum-magenta wide-leg trousers, and mustard-yellow boots dashing beside a leaping streamlined dachshund chasing bright bouncing tangerine oranges, bold lineless modernist color-blocking with dry-brush gouache grain and minimal dark pencil accents, zero text"
+    kling45_guardrails:
+      - "越保持干净温暖的米白纸底留白，整体越像获奖商业杂志动态插画"
+
+  - id: S40
+    name_zh: 孔版印刷撞色动画（骑向落日 / Riso 复古波普）
+    name_en: Risograph Spot-Color Printmaking Animation
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "35% 暖米色印刷纸底色，65% 限量 3–4 支高反差孔版专色叠印（荧光珊瑚粉、朱红橘、鲜钴蓝）及叠色自然产生的紫黑暗部"
+      surface_material: "真实 Risograph 孔版印刷粗颗粒网点渐变、轻微专色套印错位边缘、手工独立画报质感与强逆光平面海报构图"
+      character_form: "利落动感的青春 2D 动画剪影与轮廓，飞扬围巾与骑行身影极具独立音乐 MV 自由感"
+    motion_physics:
+      fps_feel: "24fps 输出配每 2 帧一换（12fps 复古印刷抽帧手感），网点颗粒随帧微跳，海面落日橙光随节奏闪烁"
+      acting_style: "独立音乐 MV、青春海岸骑行、潮流复古品牌视觉片"
+    camera_grammar:
+      preferred: ["海滨公路侧面丝滑跟拍骑行剪影", "大落日逆光海报级宽银幕定格", "高对比专色转场切换"]
+      avoid_patterns: ["避免全彩写实平滑渐变（会丢掉孔版限色套印灵魂）"]
+    audio_dna: "温暖黑胶模拟合成器、独立摇滚清亮电吉他、海风车铃声配轻快复古节拍"
+    first_frame_template: "16:9 vibrant 2D Risograph printmaking animation still on warm cream textured paper stock, breezy young cyclist with cobalt-blue hair and a fluttering fluorescent coral-pink scarf pedaling along a coastal village cliffside road toward a huge blazing vermilion-orange sunset over the sea, authentic Risograph coarse stipple halftone grain, slight spot-ink layer misregistration, limited high-contrast palette of coral-pink, vermilion orange, and vivid cobalt blue, zero text"
+    kling45_guardrails:
+      - "全片严格锁死在 3–4 种专色内（不要塞进五颜六色杂色），孔版高级感瞬间拉满"
+
+  - id: S41
+    name_zh: 炭笔和纸淡彩风（辉夜姬物语风）
+    name_en: Kaguya Charcoal & Washi Translucent Wash
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 粗糙和纸纤维米白大留白(#F2EDE6)，30% 透明淡雅樱粉(#E8BCC4)与若草绿(#9EB58E)水彩薄晕，15% 抖动开放式炭笔原线(#5A4E48)"
+      surface_material: "开放式不闭合的抖动炭笔速写原线（情绪爆发奔跑时骤变为狂放粗炭飞白）、极薄透明水彩晕染、四周自然淡入粗糙和纸边缘"
+      character_form: "灵动传神的东方古典手绘人物，极度擅长表现狂喜、奔逃与自然生命律动"
+    motion_physics:
+      fps_feel: "24fps 充满生命力的手工原画呼吸感，平缓时细线轻颤，奔跑爆发时整幅画面化作狂飙炭笔飞白线"
+      acting_style: "东方诗意狂奔、四季流转抒情、高格调电影节艺术短片"
+    camera_grammar:
+      preferred: ["贴身疾速跟拍衣袂翻飞穿过竹林花雨", "四周和纸留白温柔推拉", "情绪骤变切入狂草炭笔特写"]
+      avoid_patterns: ["避免满画幅厚重死板数码填色", "避免平滑 3D 光泽"]
+    audio_dna: "古筝清响、竹林沙沙风声、赤足奔跑衣帛声配空灵东方管弦与独奏钢琴"
+    first_frame_template: "16:9 poetic Japanese hand-drawn charcoal and watercolor wash animation still on rough fibrous washi paper (#F2EDE6), young princess in flowing pale sakura-pink silk robes running joyfully through a sunlit bamboo grove with drifting spring petals, loose open jittery hand-drawn charcoal outlines (#5A4E48) turning dynamic and sketchy in motion, delicate translucent sage-green (#9EB58E) and blush-pink (#E8BCC4) watercolor washes fading naturally into raw paper margins, zero text"
+    kling45_guardrails:
+      - "必须保留画面边缘和纸淡出留白，才能保住真正的手绘和纸电影气韵"
+
+  - id: S42
+    name_zh: 凯尔特手抄本绘本风（海洋之歌 / 狼行者风）
+    name_en: Cartoon Saloon Celtic Illuminated 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "50% 深邃午夜靛蓝与幽林孔雀青底色(#0A1828 / #1E6B96)，35% 荧光水青(#52BBC4)与流光金线(#E5BB48)螺旋几何纹样，15% 温暖层叠水彩纸肌理"
+      surface_material: "中世纪手抄本圆环与凯尔特螺旋卷草几何纹样、层叠平面水彩纸纹与对称装饰林木、暗底上浮起发光金青细线"
+      character_form: "圆润几何化绘本孩童与灵动银白森林狼群，奔跑时化作流动金色几何光带"
+    motion_physics:
+      fps_feel: "24fps 诗意流畅的横向画卷奔跑，树干花纹层层视差错动、发光几何粒子如星河环绕"
+      acting_style: "自然神话冒险、森林灵兽奇遇、音乐治愈童话大片"
+    camera_grammar:
+      preferred: ["多层视差森林横向丝滑跟拍奔跑", "圆环对称神庙构图缓慢推进", "金色光带丝滑穿梭转场"]
+      avoid_patterns: ["避免写实 3D 透视破坏装饰平面层次"]
+    audio_dna: "空灵凯尔特吟唱、手鼓、爱尔兰哨笛、森林风声与轻盈狼奔踏叶声"
+    first_frame_template: "16:9 enchanting hand-crafted Celtic illuminated manuscript 2D animation still, young woodland child running alongside a glowing silver spirit wolf through an ancient mystical oak forest of swirling concentric spiral knots and stacked flat layered watercolor paper textures, deep midnight-indigo background (#0A1828) illuminated by luminous gold (#E5BB48), teal (#1E6B96), and glowing aqua-cyan (#52BBC4) filigree line patterns, zero text"
+    kling45_guardrails:
+      - "多用正面横向视差跟拍，最能发挥多层平面手抄本装饰纹样的视觉奇观"
+
+  - id: S43
+    name_zh: 波斯 / 丝路细密画装饰风
+    name_en: Silk Road Persian Miniature Decorative Art
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "40% 温润做旧象牙羊皮纸底与繁密对称花卉边框，45% 宝石青金石蓝、松石绿、朱砂红与翡翠绿高贵矿彩，15% 鎏金光晕与极细手工描金线"
+      surface_material: "无焦点透视的古典高视点扁平装饰构图、极度繁复精致的细密画工笔花草与拱门纹样、鎏金光泽与羊皮纸纹理"
+      character_form: "华丽繁纹神鸟凤凰、宫廷乐师与穹顶亭台花园，像活过来的丝绸之路古籍珍本"
+    motion_physics:
+      fps_feel: "24fps 典雅华丽的古卷微动，金羽神鸟舒翼盘旋、八角喷泉流水轻溅、庭院柏树花枝轻摇"
+      acting_style: "丝路神话传说、异域古国寓言、奢华文化与香氛品牌短片"
+    camera_grammar:
+      preferred: ["高视点平稳漫游细密画宫廷长卷", "缓慢推进穿梭拱门与喷泉庭院", "平稳对称画框展示繁复边框"]
+      avoid_patterns: ["避免画面出现阿拉伯文/波斯文假书法乱码", "避免现代 3D 广角透视"]
+    audio_dna: "乌德琴拨弦、轻盈铃鼓、庭院喷泉水声与丝绸微风"
+    first_frame_template: "16:9 ornate classical Persian and Silk Road miniature painting 2D animation still, richly patterned mythical phoenix bird with flowing golden plumage soaring above domed turquoise arched pavilions, cypress trees, and blooming courtyard fountains framed by intricate symmetrical floral arabesque borders, flat elevated decorative perspective, ultra-fine brushwork, lapis lazuli blue, vermilion red, emerald green, and burnished gold-leaf on aged ivory parchment, zero calligraphy or text"
+    kling45_guardrails:
+      - "务必显式写明“边框与建筑纯几何花卉卷草纹，无任何书法文字或铭文”，根治假异域乱码"

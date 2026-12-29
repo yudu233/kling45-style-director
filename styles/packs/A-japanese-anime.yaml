@@ -1,0 +1,289 @@
+pack: A
+category_name: 日系番剧与名导作者风
+styles:
+  - id: S01
+    name_zh: 现代日系 2D 番剧赛璐璐
+    name_en: Modern 2D Anime Cel
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "55% 晴空蔚蓝(#5CA4E8)与暖日光街景(#F2E8D5)，30% 干净饱和角色服装主色，15% 清晰二阶硬边赛璐璐阴影与通透高光边"
+      surface_material: "干脆利落的精细深色手绘轮廓线、均匀纯净的平涂赛璐璐色块、边界清晰的二阶平面阴影、柔和通透的数字水彩背景"
+      character_form: "现代日系商业番剧标准头身比例，眼眸清亮有神、发丝分组清晰自然"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，日常一拍二（每 2 帧一换）保清爽呼吸感，高潮切一拍一全帧流畅"
+      acting_style: "自然微表情切换、校园/都市烟火互动、干脆少年热血动作"
+    camera_grammar:
+      preferred: ["平视中近景切微表情特写", "贴身跟拍奔跑", "仰拍晴空留白突显手势与眼神"]
+      avoid_patterns: ["避免写实 3D 塑料反光", "避免密集雨雾糊掉细线稿"]
+    audio_dna: "清爽现代动漫环境音（风铃、电车、脚步、衣料摩擦）配轻快吉他流行或燃系摇滚"
+    first_frame_template: "16:9 high-budget modern Japanese 2D TV anime cel still, crisp fine dark ink lineart, clean flat cel-shaded colors with sharp two-tone hard shadows, luminous hand-painted sunlit urban embankment background (#5CA4E8, #F2E8D5), expressive anime character with clear glossy eyes and layered fluttering hair, crisp daylight clarity, unlabelled blank signs, zero text"
+    kling45_guardrails:
+      - "气候优先选干爽晴天、清晰黄昏或明月夜保锐利 2D 线稿；精细特写主动切纯净天空背景"
+      - "背景招牌、书本、黑板声明纯素面色块无印刷字母"
+
+  - id: S02
+    name_zh: 吉卜力 / 宫崎骏治愈水粉风
+    name_en: Ghibli / Miyazaki Pastoral Gouache 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 清澈晴空蓝(#5484C8)与丰茂草木绿(#72A45A)，30% 温润暖杏与奶油云白(#EBB889 / #F3EEE4)，15% 暖红/明黄生活点缀"
+      surface_material: "不透明海报水粉厚涂自然风景与蓬松积云，人物采用克制干净的纤细手绘墨线与温润平涂阴影，覆柔和 35mm 怀旧胶片暖颗粒"
+      character_form: "自然质朴、充满生命力的经典手绘人物与圆润小生灵，发丝衣摆随微风轻颤"
+    motion_physics:
+      fps_feel: "24fps 温润呼吸感手绘节拍，突出云影掠草坡、食物热气、发梢随风与蓝天飞行动态"
+      acting_style: "治愈旅途、田园骑行、生活烟火与温柔克制的情感流露"
+    camera_grammar:
+      preferred: ["舒缓横向全景移镜扫过田野与云海", "轻盈跟随奔跑背影或飞行器", "暖光自然细节近景"]
+      avoid_patterns: ["避免赛博高频闪烁霓虹", "避免暴力撕裂式鱼眼乱甩"]
+    audio_dna: "夏日蝉鸣、青草微风、远方铁道声、炊烟细响配清澈钢琴与弦乐抒情曲"
+    first_frame_template: "16:9 classic hand-drawn pastoral anime film still, lush opaque poster-color gouache painted billowing summer clouds and sunlit green valley meadows (#5484C8, #72A45A), clean delicate hand-inked character outlines with warm soft cel shading, golden afternoon sunlight (#EBB889), subtle 35mm vintage film warmth, peaceful breathing breeze, zero text"
+    kling45_guardrails:
+      - "切忌塞过多碎切镜头，用大景别自然流动 + 1 个温暖生活微动态最出片"
+
+  - id: S03
+    name_zh: 新海诚通透天空光影风
+    name_en: Makoto Shinkai Luminous Sky 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    recommended_engine: E2-无缝匹配转场引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 高透深空钴蓝(#1D4ED8)与晴空青(#60A5FA)巨型云海，30% 逢魔暮霞紫粉(#D472B2)与晚霞暖橘(#F6AE74)，15% 刺目丁达尔逆光束与发丝发光轮廓边"
+      surface_material: "极度细腻写实级手绘天空云海、玻璃水面反光与都市铁道光影，真实光学镜头光斑，人物清爽 2D 线稿压出通透金色逆光边"
+      character_form: "清秀修长青春二次元人物，发梢与衣领在逆光微风中泛起发光金边"
+    motion_physics:
+      fps_feel: "24fps 丝滑电影级抒情律动，云海流动、电车掠过、逆光微尘缓飘营造强烈情绪张力"
+      acting_style: "黄昏铁道偶遇、青春奔跑、清晨城市苏醒、逆光回眸"
+    camera_grammar:
+      preferred: ["大广角仰拍人物剪影配 60% 以上耸天云海", "随电车丝滑横移", "玻璃倒影无缝匹配切场"]
+      avoid_patterns: ["避免暗沉脏乱构图", "避免密集雨雾糊掉天空通透度"]
+    audio_dna: "夏风、远处铁道道口叮当铃声、脚步轻响配清澈独奏钢琴与弦乐渐强"
+    first_frame_template: "16:9 breathtaking luminous theatrical 2D anime film still, ultra-transparent deep cobalt sky (#1D4ED8) melting into radiant twilight magenta (#D472B2) and golden-orange clouds (#F6AE74) filling over 60% of the frame, dramatic volumetric sunbeams and crisp optical lens flare, reflective glass railway platform, clean hand-drawn 2D character rim-lit with glowing golden edge light, blank unlabelled signs, zero text"
+    kling45_guardrails:
+      - "给天空留足 50–65% 构图占比；站牌与车厢声明纯色块图标无可读文字"
+
+  - id: S04
+    name_zh: 京阿尼柔焦宝石瞳风
+    name_en: Kyoto Animation Soft-Focus Jewel-Eye 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    recommended_engine: E2-无缝匹配转场引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "50% 暖金奶油逆光与柔焦花房浅景深(#F0DFA8 / #E4B668)，30% 淡晴空蓝与洁白窗纱(#86B4D8)，20% 温润棕褐暗部(#5E5448)"
+      surface_material: "大光圈电影浅景深奶油柔光晕影、纤细通透手绘发丝逆光透色、多层次折射光泽的宝石般手绘眼眸与细腻飘浮花瓣光斑"
+      character_form: "极度精致柔美的细腻手绘二次元比例，指尖与眼波微表情极其传神"
+    motion_physics:
+      fps_feel: "24fps 极致柔滑的细腻作画，慢推镜头捕捉睫毛轻颤、发丝拂脸、泪光微闪与窗纱鼓动"
+      acting_style: "深情独白、细腻微表情演技特写、唯美文艺成长与催泪瞬间"
+    camera_grammar:
+      preferred: ["极浅景深慢推至宝石眼眸特写", "逆光窗边侧颜与指尖局部微距", "飘飞花瓣自然掠过镜头前景"]
+      avoid_patterns: ["避免生硬粗黑漫画线条", "避免高频剧烈晃动剪辑"]
+    audio_dna: "极其安静清透的室内空气感（钢笔划纸、微风拂窗、轻柔呼吸）配优雅大提琴与温暖钢琴"
+    first_frame_template: "16:9 ultra-delicate high-budget theatrical 2D Japanese anime film still, close-up beside a sunlit conservatory window with fluttering pale petals, creamy shallow depth-of-field bokeh, warm golden afternoon backlight glowing transparently through wispy fine hair strands (#F0DFA8, #E4B668), luminous jewel-like reflective eyes, soft pastel sky blue (#86B4D8) and warm sepia shadows (#5E5448), zero text"
+    kling45_guardrails:
+      - "最擅长中近景与特写细腻演戏，动作幅度和切镜速度要克制温柔，给足 2.5–3.5 秒留白"
+
+  - id: S05
+    name_zh: 90s 复古赛璐璐胶片风
+    name_en: 90s 35mm Retro Cel Anime
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    recommended_engine: E2-无缝匹配转场引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "50% 复古暮蓝与城市暗紫(#2E3554)，30% 粉彩樱粉(#F6C8D4)与晴空青蓝(#87C2E8)，20% 奶油鹅黄高光(#F7DF74)与胶片微红溢色"
+      surface_material: "90 年代手绘赛璐璐片质感、干脆黑墨线、水彩晕染梦幻夜景背景、真实 35mm 胶片柔光晕影与柔和细颗粒"
+      character_form: "经典 90 年代修长精致二次元比例，蓬松层次发丝，清亮多层手绘瞳孔高光"
+    motion_physics:
+      fps_feel: "24fps 模拟 90 年代高预算手绘律动，车窗倒影掠过、夜风吹发富有怀旧节奏感"
+      acting_style: "都市夜游、怀旧浪漫、复古街头滑板与轻奇幻日常"
+    camera_grammar:
+      preferred: ["宽银幕缓推车窗夜景", "复古街角低角度跟拍", "镜面水面倒影无缝转场"]
+      avoid_patterns: ["避免现代油腻 3D 光泽"]
+    audio_dna: "复古都市合成器贝斯与萨克斯、轻微磁带暖底噪、夜风与电车驶过铃声"
+    first_frame_template: "16:9 authentic 1990s retro 35mm cel anime cinema still, crisp hand-inked outlines, flat cel shading with soft pastel watercolor-painted night city backdrop (#2E3554, #F6C8D4, #87C2E8), warm cream light bloom (#F7DF74), genuine 35mm film grain and gentle vintage red halation glow, abstract glowing blocks with zero readable text"
+    kling45_guardrails:
+      - "背景霓虹招牌与贩卖机显式声明纯几何色块图标无可读文字"
+
+  - id: S06
+    name_zh: 80s 赛博巨构赛璐璐（阿基拉 / 攻壳风）
+    name_en: 80s Cyberpunk Megastructure 35mm Cel
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 深邃午夜铁蓝与巨构水泥暗影(#161826)，30% 胶片多重曝光猩红光轨(#C92C24)与冷青霓虹(#3E889C)，15% 工业琥珀橘光(#E28844)"
+      surface_material: "建筑制图级高密度手绘赛博摩天楼与裸露管线、真实胶片光学尾灯光轨拖影、粗粝 35mm 电影胶片颗粒与暗夜冷雾"
+      character_form: "硬朗写实 80 年代剧场版手绘人物与厚重机械载具，衣料与机车金属极具真实质感"
+    motion_physics:
+      fps_feel: "24fps 全帧厚重高速作画，强调机车急刹漂移尾灯拉丝、地面碎石飞溅与压迫感巨构纵深穿梭"
+      acting_style: "午夜高架机车追逐、硬核赛博潜入、末世巨构都市震撼展现"
+    camera_grammar:
+      preferred: ["贴地低角度高速追拍机车甩尾", "极端仰拍压迫感巨构摩天楼群", "车灯拖影划过镜头的疾速切场"]
+      avoid_patterns: ["避免廉价干净光滑现代 3D 渲染", "避免明亮清新日系校园配色"]
+    audio_dna: "低沉轰鸣的机车引擎、刺耳胎噪急刹、雨夜电流嗡鸣配厚重模拟合成器与交响打击乐"
+    first_frame_template: "16:9 authentic 1980s theatrical cyberpunk 35mm cel anime still, lone motorcyclist in a crimson leather jacket speeding along an elevated highway through a dizzyingly dense architecturally drafted nocturnal megacity (#161826), multi-exposure optical neon light trails in crimson (#C92C24), cool cyan (#3E889C), and amber (#E28844), gritty 35mm film grain and halation, pure geometric neon blocks, zero text"
+    kling45_guardrails:
+      - "高密度城市霓虹最易出乱码假招牌，必须明确写死“所有楼体霓虹为纯抽象几何光带，无任何字母或汉字”"
+
+  - id: S07
+    name_zh: 飞碟社 2.5D 高对比特效动作风
+    name_en: Ufotable Theatrical 2.5D HDR Action VFX
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "55% 极夜暗紫/深青压底(#14121A)，30% 对立阵营高饱和主色（炽烈熔金橘 #E86228 vs 电光青蓝 #2CE8DC），15% 暖金火花与刺眼白炽高光(#F4D078)"
+      surface_material: "锐利干净 2D 剧场版角色线条无缝融进大纵深 3D 夜暮体积光雾，刀锋般锋利的硬边能量笔触与密集火星微粒"
+      character_form: "高精比例剧场版二次元人物，眼神犀利、衣袂发丝受劲风剧烈拉扯、双色强侧逆光"
+    motion_physics:
+      fps_feel: "24fps 全帧高速作画，关键硬碰瞬间插 2–3 帧高反差黑白/金青冲击帧并顿帧 0.3–0.5 秒"
+      acting_style: "零站桩贴身肉搏、借力打力、持续物理战损贯穿全片"
+    camera_grammar:
+      preferred: ["14mm 贴身低角度手持跟拍", "360° 空中环绕高速追拍", "胸上双人交锋贴脸特写"]
+      avoid_patterns: ["避免对称大远景站桩放波", "避免厚重浓烟糊脸"]
+    audio_dna: "高频兵器金属交击、拳脚闷响、火焰盛放配摇滚大鼓与交响铜管，高潮冲击帧前 0.5 秒绝对静音"
+    first_frame_template: "16:9 theatrical 2.5D HDR anime action still, crisp hand-drawn 2D cel warriors locked mid-clash in an extreme 14mm low-angle close-up inside a dark volumetric midnight courtyard (#14121A), blinding molten-orange flame slashes (#E86228) colliding against electric-cyan lightning blades (#2CE8DC), razor-sharp painted energy arcs and golden sparks (#F4D078), intense rim lighting, zero text"
+    kling45_guardrails:
+      - "第 0 秒即进入交锋或全速起动，60%+ 贴身近景保五官清晰，持续保留环境碎裂战损"
+
+  - id: S08
+    name_zh: 扳机社荧光赛博狂飙 2D
+    name_en: Studio Trigger Neon Cyber Overdrive 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "55% 极夜深黑与深紫蓝底色(#0B0912)，30% 刺眼荧光黄(#EAE018)与电光青(#2CE8DC)，15% 狂暴洋红(#DE1EE6)与纯白闪光"
+      surface_material: "锋利几何赛璐璐平涂、刀切硬黑阴影、高饱和荧光轮廓光边、三色残影拖尾与爆裂几何特效"
+      character_form: "张扬修长动感轮廓，极速冲刺拉出残影，夸张情绪张力与锐利几何瞳孔"
+    motion_physics:
+      fps_feel: "极速残影连闪配猛烈停帧定格反差，爆发瞬间全屏高反差异色/黑白冲击帧"
+      acting_style: "零重力弹射、隧道极速冲浪、能量过载冲刺、电音踩点斗舞"
+    camera_grammar:
+      preferred: ["隧道贴壁 360° 狂飙跟拍", "残影瞬移连切多角度特写", "极端俯仰斜角构图"]
+      avoid_patterns: ["避免灰蒙蒙低饱和调色", "避免慢节奏静止站立"]
+    audio_dna: "高能赛博电子合成器、失真重低音、电弧撕裂声与密集电子鼓点"
+    first_frame_template: "16:9 hyper-stylized neon cyberpunk 2D anime action still, pitch-black graphic knife-cut shadows (#0B0912) slashed by high-voltage neon yellow (#EAE018), electric cyan (#2CE8DC), and vivid magenta (#DE1EE6) energy trails, razor-sharp flat cel shading, dramatic Dutch angle dynamic smear streaks and geometric light bursts, abstract neon bars only, zero text"
+    kling45_guardrails:
+      - "荧光界面与招牌统一简化为纯粹几何荧光条纹色块，杜绝乱码电子文字"
+
+  - id: S09
+    name_zh: 小池健重墨极速赛璐璐（REDLINE 风）
+    name_en: Takeshi Koike Heavy-Ink Hyper-Speed Cel
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "55% 刀刻般大块纯黑图形化墨影(#0B0B0E)，30% 高饱和铬黄(#E8A824)与品红(#E03E72)狂野撞色，15% 钢蓝(#3D7E9E)与干刷白速度线"
+      surface_material: "极重手绘粗黑图形影块、狂放干刷速度线、8mm 鱼眼透视剧烈畸变、粗粝 35mm 印刷胶片颗粒"
+      character_form: "棱角犀利、充满肌肉爆发力与朋克张力的硬派人物与狂野机械载具"
+    motion_physics:
+      fps_feel: "24fps 极限加速度挤压拉伸，镜头随引擎震动与急刹漂移剧烈贴地狂飙"
+      acting_style: "极限弯道漂移飙车、贴身硬派重拳格斗、荷尔蒙爆棚潮酷视觉"
+    camera_grammar:
+      preferred: ["8mm 极端鱼眼低机位贴地仰拍", "车身侧面火花四溅贴身跟拍", "特写推进狂笑/咬牙重墨阴影脸"]
+      avoid_patterns: ["避免柔和粉嫩治愈滤镜", "避免平稳温吞固定中景"]
+    audio_dna: "狂暴涡轮增压嘶吼、轮胎摩擦尖啸、硬核朋克电吉他失真与重鼓点"
+    first_frame_template: "16:9 explosive heavy-ink high-speed theatrical 2D anime still, retro-futuristic race car drifting around a canyon turn in an extreme 8mm fisheye low-angle lens, razor-carved massive pure pitch-black graphic ink shadows (#0B0B0E), wild dry-brush speed lines, blazing chrome-yellow (#E8A824), hot-magenta (#E03E72), and steel-blue (#3D7E9E) clashes, gritty 35mm grain, unmarked blank car body, zero text"
+    kling45_guardrails:
+      - "车身与赛道围挡显式声明纯色块条纹无数字编号或赞助商文字"
+
+  - id: S10
+    name_zh: 汤浅政明液态自由畸变风
+    name_en: Masaaki Yuasa Liquid Elastic Pop 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "50% 极黑手绘剪影与深暮底色(#1A1214)，35% 无中间调大块高饱和纯色撞色（铬黄 #D6C228、朱红 #D83A28、群青 #3862A8），15% 狂放手绘笔刷白留白"
+      surface_material: "挣脱写实解剖束缚的液态弹性拉伸线条、无渐变平涂大色块、奔放随性的粗笔刷轮廓与强烈动势变形"
+      character_form: "肢体随速度与情绪自由拉长弯曲的弹性卡通剪影，极富生命力与荒诞幽默"
+    motion_physics:
+      fps_feel: "24fps 流畅波浪式弹性变形，跑动、跳跃与转场如液体般融化重组，充满自由作画狂想"
+      acting_style: "迷幻狂奔、音乐节拍踩点、荒诞超现实都市喜剧"
+    camera_grammar:
+      preferred: ["贴身广角扭曲透视狂奔跟拍", "肢体拉伸填满画框无缝过渡下一镜", "大色块剪影强烈构图"]
+      avoid_patterns: ["避免僵硬写实 3D 解剖结构", "避免精致细碎写实材质堆砌"]
+    audio_dna: "迷幻放克贝斯、跳跃爵士鼓点、俏皮电子合成器与夸张风声拟音"
+    first_frame_template: "16:9 avant-garde expressive 2D anime still, silhouetted urban runners sprinting joyfully across a warped curving night bridge with fluid rubbery kinetic limb elasticity, bold flat unshaded graphic color planes in vivid chrome yellow (#D6C228), vermilion red (#D83A28), and ultramarine blue (#3862A8) crashing against deep ink-black silhouettes (#1A1214), energetic rough brush contours, zero text"
+    kling45_guardrails:
+      - "越敢写夸张肢体拉伸和环境跟着弯曲，越能激发可灵 4.5 的表现力上限"
+
+  - id: S11
+    name_zh: 新房昭之 / SHAFT 几何先锋风
+    name_en: SHAFT Avant-Garde Symmetrical Geometry 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    recommended_engine: E2-无缝匹配转场引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "55% 抽离杂物的冷峻象牙白建筑留白(#F2F0EB)与冷灰(#686970)，30% 刀切锐利纯黑几何影块(#121114)，15% 刺目猩红丝带/道具视觉爆点(#BA1E2A)"
+      surface_material: "极简抽象几何建筑空间、锐利赛璐璐黑剪影、干脆戏剧化光影分割与强烈平面设计构图"
+      character_form: "清瘦修长、带有标志性侧头回眸与冷峻戏剧姿态的精致二次元轮廓"
+    motion_physics:
+      fps_feel: "24fps 极静与骤切的反差节奏，飘动红丝带、悬空纸鹤与冷冽斜角跳切营造先锋心理张力"
+      acting_style: "心理独白、高概念哲学对峙、悬疑反转与高级片头视觉"
+    camera_grammar:
+      preferred: ["超对称极简长廊倾斜 Dutch angle", "眼眸/嘴唇极近局部硬切", "黑白红异色画面突然定格"]
+      avoid_patterns: ["避免杂乱生活化日常背景", "避免平淡常规正反打"]
+    audio_dna: "空旷建筑回声、清脆高跟鞋回响、突然断音的悬疑留白配极简前卫弦乐"
+    first_frame_template: "16:9 avant-garde psychological 2D anime still, lone character centered in a stripped-down hyper-symmetrical architectural corridor of stark ivory concrete columns (#F2F0EB) and crisp tilted geometric shadows (#121114) at a surreal Dutch angle, dramatic crimson accent ribbons and floating origami cranes (#BA1E2A) slicing through cool charcoal gray negative space (#686970), sharp graphic cel silhouettes, zero text"
+    kling45_guardrails:
+      - "切忌在画面里加“文字卡片闪切”（易出乱码），全部用纯红/黑几何色块和漂浮实物道具做心理隐喻"
+
+  - id: S12
+    name_zh: 荒木飞吕彦 JoJo 雕塑排线异色风
+    name_en: Araki JoJo Sculpted Hatching Pop 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "45% 深紫罗兰与钴蓝高戏剧底调(#281442 / #2858B8)，35% 炽烈品红(#D63384)与鎏金铬黄(#EAB338)波普异色撞色，20% 密集纯黑雕塑排线阴影"
+      surface_material: "古典希腊雕塑般硬朗立体的五官骨相叠加密集干脆的纯黑钢笔排线，高潮瞬间全屏翻转波普异色撞色，奢华高级时装剪裁纹理"
+      character_form: "极富戏剧张力的时装杂志雕塑站姿，棱角颧骨、厚实眉骨与背后浮现的金色灵体气场"
+    motion_physics:
+      fps_feel: "24fps 极具仪式感的慢动作摆姿蓄力 + 瞬间爆发连击，伴随全屏波普色相切换"
+      acting_style: "高能智斗反杀、戏剧化夸张站姿对峙、时尚燃系反转短片"
+    camera_grammar:
+      preferred: ["低角度环绕推近展现雕塑站姿与气场", "眼神与唇角高对比排线特写", "爆发瞬间全屏色彩反转硬切"]
+      avoid_patterns: ["避免普通软萌日系圆脸", "避免写浮动片假名拟声词（易生成乱码）"]
+    audio_dna: "华丽哥特摇滚电吉他、交响铜管强音、清脆指响与沉重气场低频震颤"
+    first_frame_template: "16:9 dramatic high-fashion theatrical 2D anime still, poised eccentric hero in an ornate tailored avant-garde coat with golden lapels striking a classical-statue pose on a stone plaza as a golden-aura spirit hovers behind, chiseled Greco-Roman sculptural facial anatomy with dense crisp pure-black ink cross-hatching lines, audacious surreal pop-art color clash of deep violet (#281442), hot magenta (#D63384), chrome gold (#EAB338), and cobalt blue (#2858B8), zero floating symbols, zero text"
+    kling45_guardrails:
+      - "严禁要求生成“漂浮的拟声词字符”，全部用纯粹气场光环、雕塑排线和全屏异色翻转营造压迫感"
+
+  - id: S13
+    name_zh: 鸟山明复古机械冒险风
+    name_en: Toriyama Sunny Retro-Mecha Adventure 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Image 2.6 Pro
+    recommended_engine: E3-单动线一镜到底引擎 / E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "50% 通透钴蓝晴空(#3A9AD9)与清爽暖沙白(#F3EFE4)，35% 活力阳光橘(#EC7A26)与绿洲翠绿(#64984E)，15% 干脆黑墨线与金属铆钉高光"
+      surface_material: "干脆利落的手绘黑墨线、清爽明快赛璐璐平涂、极其迷人的圆润复古胶囊科幻机械结构（铆钉、软管、弧形玻璃舱盖与烟尘云团）"
+      character_form: "活力十足的经典冒险少年比例，标志性利落刺猬头与护目镜，表情明快爽朗"
+    motion_physics:
+      fps_feel: "24fps 轻快弹性十足的冒险节奏，载具颠簸扬沙、圆滚滚手绘云团尾气与干脆利落的动作起落"
+      acting_style: "沙漠载具探险、奇幻寻宝、热血阳光动作喜剧"
+    camera_grammar:
+      preferred: ["贴近沙地侧面高速跟拍复古胶囊载具疾驰", "广阔晴空大远景展现奇幻峡谷与载具纵深", "驾驶舱内兴奋表情近景"]
+      avoid_patterns: ["避免阴暗压抑写实废土调色", "避免冰冷尖锐现代军工线条"]
+    audio_dna: "轻快复古摩托引擎哒哒声、风声呼啸、沙砾飞溅配热血铜管冒险交响或复古放克乐"
+    first_frame_template: "16:9 energetic classic 1980s-1990s sunlit adventure 2D anime still, spiky-haired cheerful adventurer in goggles and orange vest piloting a charmingly rounded intricately detailed retro capsule desert hover-buggy kicking up puffs of sand across a sunlit canyon beneath a bright cobalt-blue sky (#3A9AD9) and crisp white clouds (#F3EFE4), confident black ink outlines, chunky rounded mechanical bolts and curved glass cockpit, vibrant sunny orange (#EC7A26) and oasis green (#64984E), unmarked vehicle hull, zero text"
+    kling45_guardrails:
+      - "胶囊载具车身必须声明“纯色烤漆与简洁色带，无任何编号数字或标志字母”，防止车门长出乱码"

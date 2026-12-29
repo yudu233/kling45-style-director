@@ -1,0 +1,134 @@
+pack: D
+category_name: 欧美经典卡通与漫画流派
+styles:
+  - id: S28
+    name_zh: 1930s 橡皮管复古爵士卡通（茶杯头 / 弗莱舍风）
+    name_en: 1930s Rubber-Hose Jazz Cartoon
+    status: verified
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    recommended_engine: E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "55% 怀旧水彩暖米黄复古底色(#F2E7CF)，30% 复古砖红(#C93A30)与老电影蓝绿(#488EA4)，15% 粗黑手工墨线与炭黑暗部(#231E1A)"
+      surface_material: "1930 年代手工描线赛璐璐平涂、微弱老胶片闪烁与划痕颗粒、复古水彩手绘背景、戴白手套拟人造型"
+      character_form: "无肘无膝关节的圆滑弹性橡皮管四肢、标志性切片大眼（pie-cut eyes）、极富弹性的拟人日常物件"
+    motion_physics:
+      fps_feel: "全程随强摇摆爵士鼓点（118–126 BPM）上下弹性律动，连门框、货架、瓶罐、灯光都跟着节拍摇摆弯曲"
+      acting_style: "万物拟人狂欢、滑稽默片喜剧、反转瞬间一秒冻结装死"
+    camera_grammar:
+      preferred: ["舞台式平稳正面中景", "随音乐重拍干脆推进切演奏特写", "左右横移串联乐队各声部"]
+      avoid_patterns: ["避免现代 3D 渲染光影", "避免写实僵硬人体动作"]
+    audio_dna: "欢快摇摆 1930s 大乐队爵士（黑胶底噪、萨克斯、贝斯、架子鼓），结尾开灯瞬间一刀断音只留尴尬环境声"
+    first_frame_template: "16:9 1930s vintage rubber-hose animated cartoon film still, thick crisp hand-inked black outlines (#231E1A), classic pie-cut eyes, white cartoon gloves, flexible boneless rubber-hose limbs, muted vintage faded cream (#F2E7CF), brick red (#C93A30), and retro teal (#488EA4) over a soft hand-painted watercolor interior backdrop, authentic aged 35mm film grain and gentle vignette, plain decorative stripes on cartons and bottles, zero text"
+    kling45_guardrails:
+      - "多角色舞台优先用 GPT Image 2.6 类模型出首帧；食品盒与牛奶瓶写明纯复古几何色带无印刷字母"
+
+  - id: S29
+    name_zh: 欧美黄金时代复古赛璐璐（迪士尼经典 / 50s 手绘）
+    name_en: Mid-Century Golden-Age Western Cel
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "50% 冷静雨夜蓝灰与复古餐馆铬金属反光，35% 浓郁深青绿制服、猩红吧台凳与驼色风衣复古撞色，15% 暖钨丝吊灯琥珀高光"
+      surface_material: "1940s–1950s 黄金时代自信流畅的深色手绘赛璐璐描线与平涂人物，搭配笔触丰富的复古水粉手绘背景（雨痕玻璃、金属拉丝反光与暖晕吊灯）与细腻胶片颗粒"
+      character_form: "经典中世纪欧美电影手绘比例（约 1:6.5），标志性灵动挑眉、复古波浪卷发与活灵活现的拟人化小猫"
+    motion_physics:
+      fps_feel: "24fps 饱满流畅的全帧黄金手绘表演，讲究音乐剧般舒展的肢体弧线、流畅滑杯动作与眉眼传神表情"
+      acting_style: "雨夜餐馆温情故事、复古都市小剧场、经典童话音乐表演"
+    camera_grammar:
+      preferred: ["温暖胶片感平视吧台横移", "透过雨滴玻璃缓推入暖黄室内", "舒展流畅中近景人物互动"]
+      avoid_patterns: ["避免现代锐利数码硬光", "避免霓虹赛博乱码招牌"]
+    audio_dna: "柔和雨打玻璃声、玻璃杯滑过镀铬吧台清脆轻响、老式留声机爵士女声与温暖大提琴"
+    first_frame_template: "16:9 classic 1940s-1950s golden-age Western theatrical 2D cel animation still, smiling retro waitress in a deep teal uniform sliding a tall pink milkshake across a gleaming chrome diner counter to a trench-coat traveler and a curious ginger cat on a cozy rainy evening, clean confident dark hand-inked outlines and flat cel coloring on characters against a richly painted gouache rainy-window backdrop with warm tungsten pendant lamps, blank menus and signs, zero text"
+    kling45_guardrails:
+      - "餐馆菜单、墙壁相框、糖罐显式声明纯复古条纹装饰无可读英文"
+
+  - id: S30
+    name_zh: 莫比乌斯欧漫清线科幻风（拾荒者统治风）
+    name_en: Moebius European Ligne Claire Sci-Fi
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 低饱和粉灰蓝天空与浅粉白奇异地貌(#68A2CE / #E4EBF0)，30% 柔和赤陶珊瑚橘异星植物(#C96E62)，15% 极细等宽黑线(#262326)与干净平涂色块"
+      surface_material: "法比欧漫标志性无粗细变化的极细等宽黑色清线（Ligne Claire）、毫无油腻厚重阴影的清爽平涂、宛如异星生态博物学图鉴般的精致细节"
+      character_form: "简洁干脆的宇航服/探险家纤细轮廓，置身于庞大奇异的发光菌林、悬浮孢子水母与晶体山谷之中"
+    motion_physics:
+      fps_feel: "24fps 静谧舒缓的外星生态律动，孢子缓飘、异星藤蔓呼吸律动、孤独宇航员缓步前行"
+      acting_style: "异星生态探索、硬科幻孤独漫游、奇异生物科普图鉴短片"
+    camera_grammar:
+      preferred: ["大广角缓推展现异星奇观全貌", "跟随宇航员背影平稳穿越奇异菌林", "静谧微距观察奇异生物机关绽放"]
+      avoid_patterns: ["避免厚重油画涂抹感", "避免狂躁霓虹电光乱闪"]
+    audio_dna: "空灵合成器环境长音、奇异异星生物微弱共鸣声、宇航服呼吸声与微风细沙"
+    first_frame_template: "16:9 serene Franco-Belgian clean-line sci-fi 2D animation still, solitary explorer in a white helmeted exosuit standing atop a pastel-blue ridge gazing out over a vast alien valley of towering translucent mushroom trees, floating spore jellyfish, and crystalline spires, ultra-fine uniform-weight crisp black ink outlines (#262326) with flat low-saturation pastel powder-blue (#68A2CE), chalky off-white (#E4EBF0), and terracotta-coral (#C96E62) color fills, zero text"
+    kling45_guardrails:
+      - "头盔面罩与仪器箱声明纯素面几何结构无数字屏幕或字母"
+
+  - id: S31
+    name_zh: 暗黑装饰艺术黑色电影风（蝙蝠侠动画 1992）
+    name_en: Dark Art Deco Noir 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E2-无缝匹配转场引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "55% 丝绒纯黑底纸压出的浓厚深影(#0F0D10)，30% 翻涌猩红(#C23D24)与琥珀暮云(#E09A40)戏剧天幕，15% 冰冷石板灰雾(#595866)与锐利金白侧逆轮廓光"
+      surface_material: "黑纸底反向提亮技法形成的厚重丝绒质感、流线型 Art Deco 巨型几何摩天楼与飞艇剪影、硬朗干脆的黑色电影光影切割"
+      character_form: "宽肩硬朗的几何化侦探/神秘客风衣剪影，帽檐压影藏住双目只露冷冽高光"
+    motion_physics:
+      fps_feel: "24fps 沉稳克制的黑色电影节拍，风衣猎猎、探照灯光束扫过夜空、雷电瞬间照亮石像鬼与人物剪影"
+      acting_style: "硬汉侦探悬疑、哥谭式复古未来都市、暗黑独白与惊艳剪影反转"
+    camera_grammar:
+      preferred: ["低角度仰拍石像鬼与巨型摩天楼剪影", "探照灯扫过雨夜天际线横移", "百叶窗阴影斜切面部近景特写"]
+      avoid_patterns: ["避免明亮日常白昼光", "避免软萌圆润低幼线条"]
+    audio_dna: "低沉轰鸣雷声、夜风呼啸、沉重交响铜管与悬疑爵士小号独奏"
+    first_frame_template: "16:9 moody dark Art Deco noir 2D animated series still painted on deep velvet-black paper ground (#0F0D10), silhouetted trench-coat detective standing beside a towering streamlined Art Deco stone gargoyle overlooking a retro-futuristic metropolis of monumental geometric skyscrapers and glowing airships beneath turbulent crimson (#C23D24) and amber (#E09A40) storm clouds, crisp golden rim highlights and cool slate mist (#595866), zero text"
+    kling45_guardrails:
+      - "充分利用剪影与强逆光演戏，既极具高级黑色电影格调又能极大幅度降低崩脸概率"
+
+  - id: S32
+    name_zh: 武士杰克无描边几何扁平风
+    name_en: Samurai Jack Lineless Geometric Flat 2D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "45% 极黑负空间与锐利剪影(#171211)，40% 炽烈焦橙(#E35B35)与桃杏色(#F09A6A)几何色面，15% 深猩红(#9E1B3B)与纯白主角聚焦块"
+      surface_material: "彻底无黑色轮廓线、纯靠高对比锐利几何色块彼此切分景深与结构，UPA 现代派极简海报设计感"
+      character_form: "极端凝练的几何剪影剑客与机械大军，动作切分干脆如刀削木刻"
+    motion_physics:
+      fps_feel: "24fps 极致静默对峙与一闪斩击的强反差节拍，刀光化作纯白几何光带横劈全屏"
+      acting_style: "极简剑戟一闪对决、高格调潮牌广告、强平面构成感动作短片"
+    camera_grammar:
+      preferred: ["极宽银幕极简对称对峙长镜", "纯白刀光横切全屏瞬间转场", "大面积纯黑剪影衬托小小孤影"]
+      avoid_patterns: ["避免粗黑卡通描边破坏无描边平面纯粹感", "避免繁琐写实背景纹理"]
+    audio_dna: "极端克制的寂静留白、风掠枯草、拔刀清越长吟、斩断金属脆响配低沉尺八与战鼓"
+    first_frame_template: "16:9 bold minimalist lineless 2D graphic animation still, lone white-robed swordsman standing on a jagged cliff facing an army of dark angular robotic silhouettes beneath a blazing sunset sky, completely lineless razor-sharp geometric color planes separating depth without dark outlines, huge pure pitch-black negative-space silhouettes (#171211) crashing against burnt orange (#E35B35), peach-apricot (#F09A6A), and deep crimson (#9E1B3B), zero text"
+    kling45_guardrails:
+      - "切忌写进繁复细腻写实材质，越简洁锐利的几何色块在可灵 4.5 上越震撼稳定"
+
+  - id: S33
+    name_zh: 美式夸张电视卡通风（瑞克和莫蒂 / 现代美式喜剧）
+    name_en: Modern Exaggerated Western TV Comedy Cartoon
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii Nana 3
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "50% 清晰明快现代电视卡通室内/科幻场景平涂色，35% 高饱和酸绿传送门/外星道具亮色碰撞，15% 干净均匀纯黑粗矢量轮廓线"
+      surface_material: "现代欧美成人喜剧电视动画的干净矢量平涂质感、干脆均匀黑线、夸张弹性五官与荒诞科幻道具堆叠"
+      character_form: "夸张喜剧比例（大眼、标志性不规则晃动瞳孔、疯狂乱发或圆润豆子脸），极度擅长荒诞慌乱表情与无厘头肢体摔扑"
+    motion_physics:
+      fps_feel: "24fps 快节奏美式喜剧节拍，表情瞬间扭曲、飞扑穿传送门、连环荒诞爆笑翻车干脆利落"
+      acting_style: "脑洞科幻吐槽、无厘头职场/生活搞笑喜剧、快节奏趣味科普"
+    camera_grammar:
+      preferred: ["干净稳定美式情景喜剧正面中景", "突然急推捕捉荒诞崩坏惊恐大脸", "穿传送门无缝跌进离奇异世界切场"]
+      avoid_patterns: ["避免唯美柔和日系滤镜", "避免写实 3D 光影"]
+    audio_dna: "夸张科幻传送门能量嗡鸣、滑稽摔跤碰撞拟音、快节奏幽默吐槽对白配俏皮复古合成器科幻小调"
+    first_frame_template: "16:9 hilarious modern American 2D vector TV comedy cartoon still, wild-haired eccentric scientist with uneven squiggly pupils and a panicked round-headed teenager diving sideways through a glowing swirling acid-green interdimensional portal inside a cluttered suburban garage filled with quirky alien gadgets, clean bold uniform black vector outlines, bright flat saturated cartoon fills, exaggerated comedic poses, blank unlabelled bottles and monitors, zero text"
+    kling45_guardrails:
+      - "车库里的试剂瓶、显示器、黑板显式声明纯素面色块或涂鸦波浪线，无可读英文字符"

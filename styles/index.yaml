@@ -1,0 +1,587 @@
+version: "1.0"
+updated: "2026-12-29"
+total_styles: 50
+description: "Kling 4.5 Preview 50 强纯风格化动画风格库轻量索引。采用双层命名：展示/检索层保留直观经典风格原名（如吉卜力/宫崎骏、新海诚、蜘蛛侠网点），底层提示词模板全量使用形·色·质·动纯视觉特征描述，兼顾易读性与高过审率。先在此筛选 1–3 个候选风格，再按 pack_file 只读对应 1 份风格包。"
+
+categories:
+  - code: A
+    name: 日系番剧与名导作者风
+    count: 13
+    pack_file: styles/packs/A-japanese-anime.yaml
+  - code: B
+    name: 国漫、东方美学与中式传统
+    count: 8
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+  - code: C
+    name: 2.5D 三渲二与风格化 3D
+    count: 6
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+  - code: D
+    name: 欧美经典卡通与漫画流派
+    count: 6
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+  - code: E
+    name: 绘本、奇幻插画与艺术平面
+    count: 10
+    pack_file: styles/packs/E-storybook-illustration.yaml
+  - code: F
+    name: 手作定格、积木与像素
+    count: 7
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+
+styles:
+  # A. 日系番剧与名导作者风（13）
+  - id: S01
+    name_zh: 现代日系 2D 番剧赛璐璐
+    name_en: Modern 2D Anime Cel
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: mid-high
+    best_genres: [都市日常漫剧, 校园青春, 热血少年动作, 轻量喜剧]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    status: ready
+
+  - id: S02
+    name_zh: 吉卜力 / 宫崎骏治愈水粉风
+    name_en: Ghibli / Miyazaki Pastoral Gouache 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: low-mid
+    best_genres: [治愈奇幻旅途, 自然田园风景, 童年怀旧, 烟火美食]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S03
+    name_zh: 新海诚通透天空光影风
+    name_en: Makoto Shinkai Luminous Sky 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: low-mid
+    best_genres: [青春恋爱, 黄昏铁道独白, 情绪治愈转场, 唯美风景 MV]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    status: ready
+
+  - id: S04
+    name_zh: 京阿尼柔焦宝石瞳风
+    name_en: Kyoto Animation Soft-Focus Jewel-Eye 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: low-mid
+    best_genres: [唯美抒情, 细腻微表情特写, 催泪成长, 校园文艺]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    status: ready
+
+  - id: S05
+    name_zh: 90s 复古赛璐璐胶片风
+    name_en: 90s 35mm Retro Cel Anime
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: mid
+    best_genres: [复古城市夜景, 怀旧青春校园, 都市复古音乐 MV]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    status: ready
+
+  - id: S06
+    name_zh: 80s 赛博巨构赛璐璐（阿基拉 / 攻壳风）
+    name_en: 80s Cyberpunk Megastructure 35mm Cel
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [硬核赛博科幻, 机车飙车, 末世巨构都市, 暗夜追逐]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S07
+    name_zh: 飞碟社 2.5D 高对比特效动作风
+    name_en: Ufotable Theatrical 2.5D HDR Action VFX
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [高燃贴身肉搏, 神话历史对决, 刀锋光影特效打斗]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S08
+    name_zh: 扳机社荧光赛博狂飙 2D
+    name_en: Studio Trigger Neon Cyber Overdrive 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [赛博追杀, 微观科普肉搏, 机甲狂想, 电音踩点 MV]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S09
+    name_zh: 小池健重墨极速赛璐璐（REDLINE 风）
+    name_en: Takeshi Koike Heavy-Ink Hyper-Speed Cel
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [极限飙车, 硬派朋克格斗, 潮酷视觉广告]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S10
+    name_zh: 汤浅政明液态自由畸变风
+    name_en: Masaaki Yuasa Liquid Elastic Pop 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [迷幻狂奔, 音乐踩点, 荒诞超现实喜剧]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S11
+    name_zh: 新房昭之 / SHAFT 几何先锋风
+    name_en: SHAFT Avant-Garde Symmetrical Geometry 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: mid
+    best_genres: [先锋心理对话, 怪诞悬疑, 概念片头, 视觉隐喻]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    status: ready
+
+  - id: S12
+    name_zh: 荒木飞吕彦 JoJo 雕塑排线异色风
+    name_en: Araki JoJo Sculpted Hatching Pop 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: high
+    best_genres: [高能智斗异能, 先锋时尚对峙, 戏剧化群像反转]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii MJ v9
+    status: ready
+
+  - id: S13
+    name_zh: 鸟山明复古机械冒险风
+    name_en: Toriyama Sunny Retro-Mecha Adventure 2D
+    category: A
+    pack_file: styles/packs/A-japanese-anime.yaml
+    energy: mid-high
+    best_genres: [热血冒险, 复古科幻载具, 阳光动作喜剧]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Image 2.6 Pro
+    status: ready
+
+  # B. 国漫、东方美学与中式传统（8）
+  - id: S14
+    name_zh: 雾山五行狂草焦墨重彩风
+    name_en: Fog Hill Calligraphic Ink & Vermilion Guofeng
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: high
+    best_genres: [硬核国风武侠, 民俗神怪肉搏, 历史名将交锋]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S15
+    name_zh: 硬派古卷连环画重墨国漫（镖人 / 连环画风）
+    name_en: Hard-Boiled Parchment Ink-Line Wuxia Comic
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: high
+    best_genres: [历史名将对决, 硬派古风马战, 诗意反差冷兵器交锋]
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: ready
+
+  - id: S16
+    name_zh: 上美影写意留白传统水墨风
+    name_en: Classic Chinese Freehand Ink-Wash Animation
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: low-mid
+    best_genres: [东方诗意寓言, 禅意山水, 文化品牌形象片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S17
+    name_zh: 金箔岩彩装饰画（敦煌岩彩 / 青鸟与荷花）
+    name_en: Gold-Leaf & Mineral Pigment Decorative Painting
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: low-mid
+    best_genres: [国风文旅短片, 非遗美学, 东方花鸟飞天, 品牌高级视觉]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S18
+    name_zh: 东方几何史诗概念画（云间长桥风）
+    name_en: Oriental Geometric Epic Concept Art
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: mid
+    best_genres: [东方奇幻远征, 宏大古建空镜, 史诗旅途叙事]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S19
+    name_zh: 罗小黑 / 现代 2D 治愈都市国漫风
+    name_en: Modern Clean Healing 2D Chinese Animation
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: mid-high
+    best_genres: [萌宠都市奇幻, 轻量丝滑打斗, 治愈日常短剧]
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    status: ready
+
+  - id: S20
+    name_zh: 彩玻背光皮影 / 剪影剪纸风（夜之传说）
+    name_en: Backlit Stained-Glass Silhouette Cutout
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: mid
+    best_genres: [民间童话寓言, 皮影舞台叙事, 零崩脸高格调短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S21
+    name_zh: 怪化猫浮世绘和纸拼贴风
+    name_en: Mononoke Ukiyo-e Washi Paper Collage
+    category: B
+    pack_file: styles/packs/B-oriental-guofeng.yaml
+    energy: mid-high
+    best_genres: [民俗怪谈, 奇诡悬疑推理, 国潮前卫视觉]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  # C. 2.5D 三渲二与风格化 3D（6）
+  - id: S22
+    name_zh: 蜘蛛侠平行宇宙美漫网点 2.5D
+    name_en: Spider-Verse Comic Halftone 2.5D
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: high
+    best_genres: [都市极限跑酷, 潮酷反转喜剧, 高燃霓虹动作]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: verified
+
+  - id: S23
+    name_zh: 双城之战厚涂油画三渲二
+    name_en: Arcane Impasto Painterly 3D
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: mid-high
+    best_genres: [悬疑演技微剧, 暗黑蒸汽朋克, 硬派群像对峙]
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / General Image 3
+    status: ready
+
+  - id: S24
+    name_zh: 梦工厂绘本手绘 3D（荒野机器人 / 柔和绘本 3D）
+    name_en: DreamWorks Painterly Storybook 3D
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: low-mid
+    best_genres: [治愈奇幻冒险, 萌宠童话故事, 温柔自然旅途, 品牌温情片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: verified
+
+  - id: S25
+    name_zh: 皮克斯 / 迪士尼合家欢软光 3D
+    name_en: Pixar / Disney Soft-Light Family 3D
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: mid
+    best_genres: [合家欢奇幻, 萌宠情感互动, 温暖品牌角色片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: ready
+
+  - id: S26
+    name_zh: 泡泡玛特盲盒磨砂 PVC 潮玩 3D
+    name_en: Blind-Box Matte Vinyl Toy 3D
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: mid
+    best_genres: [职场吐槽萌剧, 品牌商单, 趣味科普, Q 萌角色短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S27
+    name_zh: 二次元卡通渲染 3D（原神 / 3D 乙游风）
+    name_en: Anime Toon-Shaded 3D Game Art
+    category: C
+    pack_file: styles/packs/C-25d-stylized-3d.yaml
+    energy: mid-high
+    best_genres: [二次元奇幻冒险, 游戏宣发短片, 商业漫剧主角戏]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Style Image Niji 8
+    status: ready
+
+  # D. 欧美经典卡通与漫画流派（6）
+  - id: S28
+    name_zh: 1930s 橡皮管复古爵士卡通（茶杯头 / 弗莱舍风）
+    name_en: 1930s Rubber-Hose Jazz Cartoon
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: high
+    best_genres: [爵士音乐踩点, 万物拟人喜剧, 复古幽默短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    status: verified
+
+  - id: S29
+    name_zh: 欧美黄金时代复古赛璐璐（迪士尼经典 / 50s 手绘）
+    name_en: Mid-Century Golden-Age Western Cel
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: mid
+    best_genres: [怀旧夜宵小剧场, 音乐剧表演, 复古品牌故事]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S30
+    name_zh: 莫比乌斯欧漫清线科幻风（拾荒者统治风）
+    name_en: Moebius European Ligne Claire Sci-Fi
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: low-mid
+    best_genres: [异星生态奇观, 孤独科幻漫游, 硬核科普探索]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S31
+    name_zh: 暗黑装饰艺术黑色电影风（蝙蝠侠动画 1992）
+    name_en: Dark Art Deco Noir 2D
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: mid-high
+    best_genres: [硬汉侦探悬疑, 黑色电影独白, 复古未来都市]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S32
+    name_zh: 武士杰克无描边几何扁平风
+    name_en: Samurai Jack Lineless Geometric Flat 2D
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: high
+    best_genres: [极简剑戟对决, 强设计感片头, 潮牌高对比广告]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    status: ready
+
+  - id: S33
+    name_zh: 美式夸张电视卡通风（瑞克和莫蒂 / 现代美式喜剧）
+    name_en: Modern Exaggerated Western TV Comedy Cartoon
+    category: D
+    pack_file: styles/packs/D-western-cartoon-comic.yaml
+    energy: high
+    best_genres: [无厘头脑洞喜剧, 荒诞科幻吐槽, 轻快搞笑科普]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii Nana 3
+    status: ready
+
+  # E. 绘本、奇幻插画与艺术平面（10）
+  - id: S34
+    name_zh: 治愈系水彩蜡笔绘本风（法式绘本 / 艾特熊风）
+    name_en: French Cozy Watercolor & Crayon Storybook
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: low-mid
+    best_genres: [小红书情绪疗愈, 亲子睡前故事, 温和生活科普, 童书短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S35
+    name_zh: 逆光绘本奇幻 2.5D（童话巨兽微光风）
+    name_en: Backlit Storybook Fantasy 2.5D
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: low-mid
+    best_genres: [梦幻童话冒险, 治愈奇幻森林, 巨型温柔灵兽故事]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S36
+    name_zh: 有机生物发光奇幻动画（雨林光翼·风格化版）
+    name_en: Stylized Organic Bioluminescent Fantasy
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid
+    best_genres: [奇幻生态奇观, 巨物尺度反差, 梦幻光翼异世界]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S37
+    name_zh: 梦幻繁花装饰艺术插画风
+    name_en: Dreamy Floral Decorative Art Illustration
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: low
+    best_genres: [浪漫女性向短片, 花卉美学情绪片, 艺术插画海报动效]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S38
+    name_zh: 高彩植物童话水粉（风中的信风）
+    name_en: Vibrant Botanical Fairy-Tale Gouache
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid
+    best_genres: [明快夏日童话, 植物自然绘本, 轻快治愈冒险]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S39
+    name_zh: 现代艺术水粉撞色插画（水果叛逃 / Editorial Gouache）
+    name_en: Modern Editorial Gouache Color-Block
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid-high
+    best_genres: [生活美食脑洞, 时尚轻喜剧, 潮流品牌创意短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    status: ready
+
+  - id: S40
+    name_zh: 孔版印刷撞色动画（骑向落日 / Riso 复古波普）
+    name_en: Risograph Spot-Color Printmaking Animation
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid-high
+    best_genres: [独立音乐 MV, 青春潮流短片, 复古波普视觉广告]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S41
+    name_zh: 炭笔和纸淡彩风（辉夜姬物语风）
+    name_en: Kaguya Charcoal & Washi Translucent Wash
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid
+    best_genres: [东方诗意奔跑, 季节流转抒情, 艺术电影节短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    status: ready
+
+  - id: S42
+    name_zh: 凯尔特手抄本绘本风（海洋之歌 / 狼行者风）
+    name_en: Cartoon Saloon Celtic Illuminated 2D
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: mid
+    best_genres: [自然神话冒险, 灵兽奇遇, 治愈音乐动画]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  - id: S43
+    name_zh: 波斯 / 丝路细密画装饰风
+    name_en: Silk Road Persian Miniature Decorative Art
+    category: E
+    pack_file: styles/packs/E-storybook-illustration.yaml
+    energy: low-mid
+    best_genres: [丝路异域神话, 华丽宫廷寓言, 文化装饰美学片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    status: ready
+
+  # F. 手作定格、积木与像素（7）
+  - id: S44
+    name_zh: 手工织物布偶定格动画（针织毛衣 / 纽扣眼童话）
+    name_en: Handcrafted Knitted Fabric & Plush Stop-Motion
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: low-mid
+    best_genres: [亲子睡前童话, 温暖治愈手作短片, 节日温情品牌片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: ready
+
+  - id: S45
+    name_zh: 韦斯·安德森对称毛毡微缩定格
+    name_en: Wes Anderson Symmetrical Wool-Felt Stop-Motion
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: low-mid
+    best_genres: [冷幽默微缩群像, 动物寓言, 手工感品牌创意片]
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / General Image 3
+    status: ready
+
+  - id: S46
+    name_zh: 阿德曼手工黏土微缩定格（小羊肖恩 / 逃跑的袜子）
+    name_en: Aardman Plasticine Claymation Stop-Motion
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: mid
+    best_genres: [荒诞冷幽默, 日常物件拟人喜剧, 趣味生活科普]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S47
+    name_zh: 哥特瓷偶 / 莱卡暗黑木偶定格（修复机械鸟 / 鬼妈妈）
+    name_en: Laika Gothic Porcelain & Puppet Stop-Motion
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: mid
+    best_genres: [维多利亚暗黑童话, 怪诞奇幻悬疑, 精致机械工坊故事]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: ready
+
+  - id: S48
+    name_zh: 多层立体纸雕 / 折纸定格绘本风
+    name_en: Layered 3D Papercut Diorama Storybook
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: low-mid
+    best_genres: [童话立体书旅途, 精致节庆贺片, 品牌手工艺宣传]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    status: ready
+
+  - id: S49
+    name_zh: 乐高积木微缩定格 3D
+    name_en: Lego Interlocking Plastic Brick Stop-Motion 3D
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: high
+    best_genres: [脑洞微缩喜剧, 积木建造科普, 潮流玩具创意片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    status: ready
+
+  - id: S50
+    name_zh: HD-2D 赛博光影像素风（八方旅人式像素）
+    name_en: HD-2D Volumetric Pixel Art
+    category: F
+    pack_file: styles/packs/F-stopmotion-pixel.yaml
+    energy: mid-high
+    best_genres: [游戏怀旧动作, 硬核极客科普, 横版闯关短片]
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    status: ready

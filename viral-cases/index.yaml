@@ -1,0 +1,74 @@
+version: "1.0"
+updated: "2026-12-29"
+total_cases: 8
+description: "8 大原创爆款动画叙事骨架索引（对应 50 强风格 ID S01–S50，零版权词）。日常扩展新结构时，按 TEMPLATE.yaml 提炼钩子、节奏与原创翻拍方向追加至 cases-v1.yaml 并同步本索引。"
+
+ingest_workflow:
+  - "1. 提炼结构：只提取 0-3s 视觉钩子、30-45s 节奏骨架、情绪机制与原创替换赛道，绝不照搬原提示词，绝不留存三方账号名或外链"
+  - "2. 全面脱敏：按 references/compliance-visual-translation.md 将所有专名转译为纯视觉与物理描述"
+  - "3. 分配编号 VC-XXX 追加至 viral-cases/cases-v1.yaml，并同步写入本索引（仅引用 S01–S50 有效 ID）"
+
+cases:
+  - id: VC-001
+    name: 概念具象化·零站桩贴身肉搏对决
+    track: 历史公版人物 / 硬核科普 / 民俗神话 / 美食拟人高燃打斗
+    duration: "45s"
+    recommended_styles: [S07, S14, S08, S12]
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    conversion_driver: 强视觉冲突 + 评论区阵营站队讨论 + 机制化结局收束
+
+  - id: VC-002
+    name: 生活痛点极限大片化·冷幽默反转
+    track: 打工人早晚高峰 / 护汤骑行 / 早八起床 / 职场社死喜剧
+    duration: "30s-45s"
+    recommended_styles: [S22, S01, S26, S33]
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E3-单动线一镜到底引擎
+    conversion_driver: 前 80% 院线高燃作画 + 最后 5 秒断音破功冷幽默
+
+  - id: VC-003
+    name: 跨画框逃亡·平面破壁脑洞秀
+    track: 立体书越狱 / 画纸平面逃离 / 像素破界闯关
+    duration: "45s"
+    recommended_styles: [S48, S39, S22, S50]
+    recommended_engine: E3-单动线一镜到底引擎 / E7-跨材质穿越与情绪瞬切引擎
+    conversion_driver: 跨越二维与微缩立体空间的视觉魔术感 + 强情绪代偿治愈
+
+  - id: VC-004
+    name: 复古万物拟人·强节拍踩点反转喜剧
+    track: 深夜物件复活 / 萌宠潜行 / 职场冷幽默微缩剧
+    duration: "30s-45s"
+    recommended_styles: [S28, S45, S46, S26]
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E4-冷面中轴横移引擎
+    conversion_driver: 强洗脑音画踩点 + 开灯撞破瞬间一秒断音装死
+
+  - id: VC-005
+    name: 单媒介无硬切流变·诗意时间奇观
+    track: 宣纸水墨流变 / 水彩四季跨度 / 和纸炭笔诗意抒情
+    duration: "45s"
+    recommended_styles: [S16, S34, S41, S02]
+    recommended_engine: E6-无硬切单介质流变引擎
+    conversion_driver: 丝滑零硬切物理变形解压感 + 极高收藏转发审美格调
+
+  - id: VC-006
+    name: 古卷历史名将对决·诗意信物反差爽片
+    track: 公版历史武将单挑 / 一敌多 / 古风绘卷连载系列
+    duration: "45s"
+    recommended_styles: [S15, S14, S07, S18]
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    conversion_driver: 从容风雅强者反差感 + 诗意信物首尾闭环 + 硬派连环画质感
+
+  - id: VC-007
+    name: 东方非遗跨材质连续穿越·一镜到底奇观
+    track: 中式美学 / 民俗非遗 / 节日贺岁 / 高萌生灵追逐
+    duration: "45s"
+    recommended_styles: [S16, S17, S20, S45]
+    recommended_engine: E7-跨材质穿越与情绪瞬切引擎
+    conversion_driver: 单主角 45 秒连穿 4-6 种传统工艺材质轮廓不崩 + 强文化震撼
+
+  - id: VC-008
+    name: 硬物理规则荒诞喜剧·多画风情绪瞬切反转
+    track: 萌宠庭审 / 绝对静音 / 职场志怪 / 生活规则荒诞剧
+    duration: "30s-45s"
+    recommended_styles: [S01, S45, S46, S33]
+    recommended_engine: E4-冷面中轴横移与硬规则荒诞引擎 / E7-跨材质穿越与情绪瞬切引擎
+    conversion_driver: 前 15 秒立死荒诞硬规则 + 画风瞬切升压 + 结尾断音一秒破功

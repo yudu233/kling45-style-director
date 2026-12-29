@@ -1,0 +1,156 @@
+pack: F
+category_name: 手作定格、积木与像素
+styles:
+  - id: S44
+    name_zh: 手工织物布偶定格动画（针织毛衣 / 纽扣眼童话）
+    name_en: Handcrafted Knitted Fabric & Plush Stop-Motion
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E3-单动线一镜到底引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "50% 深邃靛蓝毛毡童话夜空与手工陶土屋瓦，35% 温暖芥末黄粗棒针毛衣、锈红锁边背带裤与青绿围巾，15% 玻璃罐暖金星光点光源与柔和月光轮廓边"
+      surface_material: "清晰可触的粗毛线麻花针织肌理、针毡羊毛蓬松发丝与云朵、粗棉线手工锁边缝线、圆润亮面黑纽扣眼与微缩棚拍浅景深"
+      character_form: "三头身呆萌手作布偶娃娃与毛毡小猫头鹰，短圆小手与温暖童话神态治愈感满分"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，布偶动作按每 2 帧微调一格（12fps 温暖手作定格节拍），保留细微毛绒轻颤与温和节奏"
+      acting_style: "亲子睡前童话、星光许愿微故事、节庆温情与母婴/家居品牌短片"
+    camera_grammar:
+      preferred: ["微缩棚拍暖光浅景深平视缓推", "贴近玻璃星光罐捕捉暖光映照毛衣纹理", "温柔平稳全景看屋顶夜空"]
+      avoid_patterns: ["避免冰冷锐利光滑 CG 质感", "避免高速剧烈甩镜"]
+    audio_dna: "柔和织物轻摩声、玻璃罐轻叩、夜风细响配温暖八音盒、拨弦竖琴与轻柔摇篮曲"
+    first_frame_template: "16:9 heartwarming miniature stop-motion knitted fabric doll diorama still, tiny hand-sewn doll girl with glossy black button eyes, fuzzy needle-felted wool hair, chunky cable-knit mustard-yellow sweater, teal scarf, and blanket-stitched rust overalls gently placing a glowing golden star into a glass jar on a terracotta rooftop beside a small felted owl beneath a deep indigo night sky with wool clouds, warm golden starlight illuminating yarn textures, macro shallow depth of field, zero text"
+    kling45_guardrails:
+      - "视频提示词开头锁定“保持粗毛线针织、羊毛绒毛与黑纽扣眼的手作质感，每 2 帧微调的 12fps 定格节奏”"
+
+  - id: S45
+    name_zh: 韦斯·安德森对称毛毡微缩定格
+    name_en: Wes Anderson Symmetrical Wool-Felt Stop-Motion
+    status: ready
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / General Image 3
+    recommended_engine: E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "55% 复古干爽米白与低饱和芥末黄(#ECE8DF / #C89B54)，30% 微缩胡桃木暖深褐(#4A433D)，15% 砖朱红核心视觉道具点缀(#8B4A39)"
+      surface_material: "真实手工羊毛毡绒毛纤维、细微缝线、木片硬纸板微缩实景娃娃屋剖面舞台（前景深胡桃木框缘造三层纵深）、干爽棚拍漫射光与 35mm 胶片哑光颗粒"
+      character_form: "手工缝制羊毛毡微缩小动物或人物偶戏，正脸冷面凝视、逆光边缘透出绒毛"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，人偶按每 2 帧微调一格（12fps 顿挫定格节拍），面无表情干脆仪式感动作"
+      acting_style: "冷面荒诞幽默、对称仪式感微动作、严丝合缝微缩机关与动物寓言"
+    camera_grammar:
+      preferred: ["绝对中轴对称平拍", "90° 垂直墙面匀速横向轨道平移揭晓隔壁隔间", "垂直俯拍微缩桌面清单"]
+      avoid_patterns: ["避免晃动手持跟拍", "避免鱼眼广角扭曲对称舞台"]
+    audio_dna: "干爽安静棚拍空间感，木抽屉轻滑、清脆小铜铃、毛毡轻放闷响配俏皮羽管键琴与拨弦"
+    first_frame_template: "16:9 handcrafted tactile wool-felt stop-motion diorama still, strict dead-center symmetrical flat-front dollhouse cross-section framed by dark walnut foreground edges, needle-felted miniature badger clerk in a brick-red waistcoat (#8B4A39) staring deadpan behind pastel mustard (#C89B54) and faded cream (#ECE8DF) cubbies holding tiny wool-felt trinkets, visible fuzzy wool fibers and tiny stitched seams, soft dry studio diffused light, 35mm film grain, blank wooden signs, zero text"
+    kling45_guardrails:
+      - "跨隔间多道具计数剧情优先用多图参考；柜台木牌与标签写明纯素面无文字"
+
+  - id: S46
+    name_zh: 阿德曼手工黏土微缩定格（小羊肖恩 / 逃跑的袜子）
+    name_en: Aardman Plasticine Claymation Stop-Motion
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    recommended_engine: E4-冷面中轴横移引擎 / E5-12fps 强节拍踩点引擎
+    visual_dna:
+      palette_ratio: "50% 温馨复古微缩室内暖灰/青灰瓷砖(#DFD7CC)，35% 饱和陶土橘(#D25C34)与复古牛仔蓝(#4E6E9E)，15% 深褐木质与柔和窗光阴影(#5E4638)"
+      surface_material: "真实手工捏制哑光油泥/黏土质感，表面保留细微捏痕、指纹印记与圆润手工倒角，搭微缩织物、编织篮与柔和棚拍散光"
+      character_form: "夸张憨萌的大眼眉骨、宽大橡皮泥嘴巴与细长滑稽肢体，极擅长日常物件拟人喜剧"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，每 2 帧呈现手工重捏微变（12fps 纯正黏土定格），指痕随每格微小跳跃"
+      acting_style: "英式冷面荒诞喜剧、日常物件拟人逃亡、笨拙连锁翻车零对白默片"
+    camera_grammar:
+      preferred: ["微缩棚拍平视中景", "滑稽僵硬瞬间快速推近特写", "稳定三脚架固定机位看连锁翻车"]
+      avoid_patterns: ["避免光滑 CG 塑料反光", "避免高速虚焦乱甩"]
+    audio_dna: "黏土轻捏声、茶杯轻碰、洗衣机气泡声、荒诞机关咔哒声与冷场鸦雀无声配俏皮铜管口哨"
+    first_frame_template: "16:9 handcrafted plasticine claymation stop-motion film still, quirky wide-eyed clay inventor in a terracotta-ochre sweater (#D25C34) and slate-blue overalls (#4E6E9E) looking startled as a comical miniature tea-making contraption puffs sculpted clay steam inside a warm putty-toned workshop (#DFD7CC), visible delicate thumbprints and hand-molded matte clay edges, warm tabletop lighting, shallow macro depth of field, zero text"
+    kling45_guardrails:
+      - "强调“哑光手工黏土表面保留真实捏痕”，防止视频后半段滑向普通光滑 3D"
+
+  - id: S47
+    name_zh: 哥特瓷偶 / 莱卡暗黑木偶定格（修复机械鸟 / 鬼妈妈）
+    name_en: Laika Gothic Porcelain & Puppet Stop-Motion
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E2-无缝匹配转场引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "50% 维多利亚暗黑木炭黑、深蓝雨窗雾影与暗酒红丝绒(#0D152E / #2E6688)，35% 半哑光细腻瓷偶肤质与做旧黄铜齿轮(#D8B454)，15% 右侧玻璃台灯暖琥珀强对比点光"
+      surface_material: "半哑光陶瓷人偶肌肤或精致硅胶布艺偶戏、暗金刺绣厚绒衣料、氧化黄铜发条机械件、带雨痕的铅框哥特尖拱窗与微缩棚拍戏剧明暗"
+      character_form: "纤瘦修长的 BJD 瓷偶/莱卡木偶比例（纤细手指、清冷大眼与精致小下颌），神秘精致带一丝淡淡忧郁"
+    motion_physics:
+      fps_feel: "24fps 输出配 12fps 极其精致克制的微缩定格律动，发条机械鸟咔哒振翅、指尖轻旋齿轮、窗外雨影微晃"
+      acting_style: "维多利亚暗黑奇幻工坊、精致机械童话、悬疑微缩异世界故事"
+    camera_grammar:
+      preferred: ["微距浅景深缓慢推进拍陶瓷面庞与黄铜齿轮", "暖灯与冷蓝哥特雨窗明暗对角构图", "精致局部道具切镜"]
+      avoid_patterns: ["避免明亮塑料卡通色", "避免过度夸张搞笑变形"]
+    audio_dna: "精密黄铜齿轮咔哒上弦声、细密雨滴敲哥特玻璃窗、金属小鸟清脆鸣响配神秘音乐盒与低沉弦乐"
+    first_frame_template: "16:9 handcrafted Gothic porcelain doll and miniature stop-motion diorama still, slender refined BJD-proportioned young artisan in dark gold-embroidered velvet coat and burgundy scarf repairing an intricate tarnished brass clockwork bird under a warm amber glass lamp beside rain-streaked Gothic arched windows (#0D152E, #2E6688, #D8B454), semi-matte porcelain skin, dramatic warm-cool chiaroscuro tabletop lighting, shallow macro depth of field, zero text"
+    kling45_guardrails:
+      - "善用暖琥珀实用台灯撞冷蓝窗光的明暗反差，避免全片漆黑一团丢掉瓷偶细节"
+
+  - id: S48
+    name_zh: 多层立体纸雕 / 折纸定格绘本风
+    name_en: Layered 3D Papercut Diorama Storybook
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E3-单动线一镜到底引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "50% 多层深海蓝与午夜星空手工卡纸层叠，35% 暖奶油弯月、红白条纹立体纸灯塔与折纸小船，15% 纸层间真实物理投影与暖背光微芒"
+      surface_material: "可见真实粗棉纸纤维毛边、手工剪裁多层立体卡纸微缩舞台（清晰的前中后纸层间距与投影）、精致立体折纸船与温暖棚拍背光"
+      character_form: "可爱迷你的立体纸片小红帽孩童与折纸小船，在翻卷的立体纸雕海浪间航行"
+    motion_physics:
+      fps_feel: "24fps 输出配每 2 帧微移的 12fps 手作立体书定格感，波浪卡纸前后交替起伏、纸船轻摇、灯塔暖光旋转"
+      acting_style: "童话立体书旅途、节庆祝福贺片、极具高级手作温度的品牌短片"
+    camera_grammar:
+      preferred: ["微距正面平滑推进穿过层层纸雕波浪", "轻微横向视差移动凸显立体纸层间距", "温暖背光全景定格"]
+      avoid_patterns: ["避免变成平滑无纸纹的普通 3D 海洋", "避免破坏实体纸张质感"]
+    audio_dna: "清脆纸张翻折沙沙声、温柔海浪轻响、灯塔微弱风铃配温暖童话弦乐与木琴"
+    first_frame_template: "16:9 handcrafted multi-layered 3D papercut stop-motion storybook diorama still, tiny red-hooded child sailing a folded cream origami boat across layered curling deep-blue cardstock ocean waves toward a glowing red-and-white striped papercut lighthouse under a cream crescent moon and starry night paper sky, distinct physical depth and cast shadows between cut cotton-paper layers, visible paper fiber edges, warm tabletop backlighting, zero text"
+    kling45_guardrails:
+      - "必须写清“波浪、云朵、船只全部由有厚度的剪裁棉纸卡片分层搭成，带清晰纸层投影”，防后半段变成真海水"
+
+  - id: S49
+    name_zh: 乐高积木微缩定格 3D
+    name_en: Lego Interlocking Plastic Brick Stop-Motion 3D
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Nana 3 / Oii Image 2.6 Pro
+    recommended_engine: E5-12fps 强节拍踩点引擎 / E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "45% 高饱和明黄(#F2C438)、正红(#D63826)与亮蓝(#2876C4)塑料积木主色，40% 透明蓝积木海浪与纯白凸点积木云团，15% ABS 塑料微划痕高光与微距棚拍浅景深"
+      surface_material: "万物（包含海浪、水花、火焰、云朵、烟雾）100% 由带凸点的高光泽 ABS 拼插塑料积木颗粒拼搭而成，可见细微拼缝、微小划痕反光与实体微缩景深"
+      character_form: "经典明黄圆柱头 C 形手塑料小人仔，表情生动干脆、关节按积木卡槽旋转"
+    motion_physics:
+      fps_feel: "24fps 输出配 12fps 咔哒清脆积木定格节拍，高速拼搭组装、积木水花飞溅与爆笑拆散重组"
+      acting_style: "脑洞积木大冒险、极客拼搭科普、高能玩具喜剧与潮玩品牌广告"
+    camera_grammar:
+      preferred: ["微距移轴跟拍积木双翼机穿云俯冲", "高频快切积木咔哒拼装过程", "呆萌小人仔惊恐变脸微距特写"]
+      avoid_patterns: ["避免凸点上出现真品牌 Logo（去品牌化防版权拦截）", "避免混入真实流体海水/真烟雾"]
+    audio_dna: "极其解压清脆的塑料积木咔哒拼插声、哗啦散落声、玩具螺旋桨嗡鸣配活力电子摇滚"
+    first_frame_template: "16:9 lively miniature interlocking studded plastic brick stop-motion 3D film still, cheerful yellow plastic minifigure aviator piloting a colorful brick-built biplane soaring through fluffy white studded plastic brick clouds above a vibrant brick-built coastal harbor with translucent blue brick ocean waves, everything including splashes and clouds built entirely from glossy ABS studded plastic bricks with micro-scratches, macro shallow depth of field, zero logos or text on bricks"
+    kling45_guardrails:
+      - "提示词中统一使用“彩色凸点拼插塑料积木”去品牌化，并显式声明“所有积木凸点表面光滑无商标字样”"
+
+  - id: S50
+    name_zh: HD-2D 赛博光影像素风（八方旅人式像素）
+    name_en: HD-2D Volumetric Pixel Art
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii Image 2.6 Pro / Oii MJ v9
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 深邃霓虹暗蓝与夜城砖石(#121629)，30% 亮丽 16-bit 像素霓虹青/橙金(#28E0E8 / #FF9436)，15% 现代 3D 体积丁达尔光束与水洼像素倒影"
+      surface_material: "清晰颗粒分明的 16-bit 精致像素点阵角色与建筑纹理，叠加现代 3D 电影级移轴浅景深、体积光雾、实时发光粒子与水洼镜面反射"
+      character_form: "精致 16-bit 像素精灵角色，轮廓锯齿清晰干净、动作帧干脆利落，完全零崩脸风险"
+    motion_physics:
+      fps_feel: "24fps 渲染输出，像素角色以每 2 帧切换一格 16-bit 动作（12fps 复古手感），背景光影、雨滴与镜头景深以 24fps 丝滑运动形成高级反差"
+      acting_style: "横向卷轴闯关、高速像素剑戟拼刀、极客硬核科普与奇幻像素冒险"
+    camera_grammar:
+      preferred: ["2.5D 横向卷轴高速横移跟拍", "斜 45° 等距视角微距推进", "大场面环绕拉升"]
+      avoid_patterns: ["避免模糊抗锯齿糊掉锐利像素颗粒", "避免生成假游戏血条/菜单文字"]
+    audio_dna: "现代电子合成器融合 16-bit 芯片音乐燃炸节奏，清脆像素打击音与雨夜氛围"
+    first_frame_template: "16:9 breathtaking HD-2D volumetric pixel art cinematic still, hooded 16-bit pixel-art swordfighter standing on a rain-slicked cyber-fantasy stone bridge at dusk, razor-sharp unblurred 16-bit pixel sprites and tiled neon architecture (#121629) enhanced with modern 3D volumetric god-rays, glowing cyan (#28E0E8) and warm amber (#FF9436) reflections on wet pixel puddles, tilt-shift cinematic depth of field, zero HUD, zero UI, zero text"
+    kling45_guardrails:
+      - "显式声明“纯净电影画面，无血条、无分数栏、无 UI 菜单文字”，天生零崩脸"

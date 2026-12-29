@@ -1,0 +1,178 @@
+pack: B
+category_name: 国漫、东方美学与中式传统
+styles:
+  - id: S14
+    name_zh: 雾山五行狂草焦墨重彩风
+    name_en: Fog Hill Calligraphic Ink & Vermilion Guofeng
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "50% 浓墨玄黑与粗粝赭石岩壁(#1A1614)，30% 炸裂高饱和朱红焰火与熔金火星(#D9321C / #F29F05)，20% 冷青岚雾与刀光留白(#4B8894)"
+      surface_material: "粗豪狂放的枯笔焦墨轮廓线、疾风般甩出的宣纸飞白笔触、厚重浓郁岩彩重色平涂，火焰气浪呈现狂草书法笔意"
+      character_form: "凌厉硬朗东方武者筋骨轮廓，狂草粗墨勾勒翻飞衣袍，爆发瞬间阴影化作纯黑焦墨块面"
+    motion_physics:
+      fps_feel: "高速格斗段 24fps 狂放拉伸变形，出招带粗黑墨痕拖尾，撞击爆纯红黑手绘冲击帧"
+      acting_style: "拳拳到肉的中国传统武术贴身拆招、贴地低扫、借力摔投、拆柱裂石"
+    camera_grammar:
+      preferred: ["超近距离贴身手持甩镜", "随长枪拳锋急推", "打穿木墙劈岩连续追拍"]
+      avoid_patterns: ["避免素淡寡白水墨空站", "避免凌空飘浮对波"]
+    audio_dna: "凌厉兵器破空、沉重拳肉闷响、烈焰呼啸配狂暴唢呐/中国大鼓/摇滚贝斯"
+    first_frame_template: "16:9 explosive Chinese ink-brush martial arts 2D anime action still, aggressive calligraphic dry-brush black ink outlines, sweeping rough ink smear trails on textured paper grain, saturated vermilion flames (#D9321C) and molten gold sparks (#F29F05) tearing through dark charcoal-indigo mist (#1A1614) and cool teal rim accents (#4B8894), fierce eastern martial artist launching a spinning spear strike mid-air, flying splinters and ink embers, zero text"
+    kling45_guardrails:
+      - "保持高饱和朱红/熔金重彩压住水墨底色，保证短视频高燃观感不发素"
+
+  - id: S15
+    name_zh: 硬派古卷连环画重墨国漫（镖人 / 连环画风）
+    name_en: Hard-Boiled Parchment Ink-Line Wuxia Comic
+    status: ready
+    best_input_mode: multi_ref_2img
+    recommended_image_model: Oii Nana 3 / Oii MJ v9
+    recommended_engine: E1-零站桩贴身肉搏引擎
+    visual_dna:
+      palette_ratio: "55% 泛黄古卷宣纸与苍茫尘土暖赭底调(#DFC89E / #C4A56B)，30% 武将强辨识阵营色（青绿鎏金 #3D6E5C vs 猩红战袍 #B8251C vs 霜白战甲 #EAE6DC），15% 纯黑干笔飞白墨痕(#141210)与诗意落花(#E87A88)"
+      surface_material: "粗犷凌厉手工沾水笔与焦墨轮廓线、密集连环画平行排线阴影、粗糙泛黄宣纸颗粒与写实精雕古代甲胄战马"
+      character_form: "写实硬朗传统连环画武侠漫画骨相，剑眉星目、铠甲披风猎猎，坐骑与长兵器极具重量感"
+    motion_physics:
+      fps_feel: "24fps 电影级凌厉高速冷兵器交锋，带干笔飞白墨迹拖尾，穿插 0.8–1.2 秒刃尖贴眼或落花微距特写"
+      acting_style: "单骑迎战、凌空踩兵器借力、松弛吟诗与焦躁围攻的气场反差"
+    camera_grammar:
+      preferred: ["大俯拍阵型建立", "贴地侧面高速跟拍战马奔腾", "刃尖与眼神超微距特写"]
+      avoid_patterns: ["避免现代荧光激光特效", "避免同色系多武将混战"]
+    audio_dna: "金铁交鸣、战马嘶鸣与密集马蹄、战旗猎猎配国风重鼓摇滚与极短克制古风台词"
+    first_frame_template: "16:9 hard-boiled Chinese scroll ink-line historical wuxia comic animation still, bold rugged black dip-pen outlines with dense hand-drawn cross-hatching shading, aged warm parchment ochre sky and dusty stone arch bridge (#DFC89E, #C4A56B), lone heroic general in emerald-green robe and gilded armor (#3D6E5C) riding a black stallion facing crimson rivals (#B8251C), swirling dry-brush black ink motion trails and drifting pink petals (#E87A88), unmarked banners, zero text"
+    kling45_guardrails:
+      - "多武将马战严格「一人一色一马」阵营编码；战旗匾额声明写意墨痕无清晰文字"
+
+  - id: S16
+    name_zh: 上美影写意留白传统水墨风
+    name_en: Classic Chinese Freehand Ink-Wash Animation
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E6-无硬切物理流变引擎
+    visual_dna:
+      palette_ratio: "60% 温润生宣纸米白大面积留白呼吸感(#F4EFE4)，30% 焦浓重淡清五色湿润水墨晕染(#1D1F21 / #6D7378)，10% 极淡石青、赭石或暖灯笼微光点睛"
+      surface_material: "真实吸墨生宣纸纤维纹理、完全无硬轮廓线的湿画法墨韵自然渗化、枯润相间的传统毛笔写意山石垂柳"
+      character_form: "清雅简逸的写意古人、小舟、飞鸟与灵兽，纯靠墨色浓淡与飘逸笔势传神"
+    motion_physics:
+      fps_feel: "24fps 舒缓飘逸的墨韵呼吸节奏，水波涟漪、云雾聚散、舟行墨痕如宣纸上自然晕开"
+      acting_style: "月夜行舟、山水游历、东方禅意寓言与文化形象短片"
+    camera_grammar:
+      preferred: ["长卷式平稳横向缓缓移镜", "固定空灵大留白全景看孤舟远行", "烟雾墨韵自然遮挡转场"]
+      avoid_patterns: ["避免黑硬现代动漫描边", "避免高饱和荧光粒子与乱码红印章"]
+    audio_dna: "清越古琴泛音、箫声、轻柔船桨拨水、远山钟声与极静留白"
+    first_frame_template: "16:9 poetic classic Chinese ink-wash animation still painted on absorbent raw rice paper (#F4EFE4), lone white-robed scholar holding a warm glowing paper lantern inside a small wooden boat drifting past misty weeping willows and distant mountain silhouettes under a pale moon, completely lineless wet-on-wet sumi ink diffusion, subtle mineral indigo and pale tea-ochre washes, vast breathing cream negative space, zero text or red seals"
+    kling45_guardrails:
+      - "必须显式写明“无题字、无落款、无红色篆刻印章”，否则模型极易自动盖出乱码假印章"
+
+  - id: S17
+    name_zh: 金箔岩彩装饰画（敦煌岩彩 / 青鸟与荷花）
+    name_en: Gold-Leaf & Mineral Pigment Decorative Painting
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎 / E2-无缝匹配转场引擎
+    visual_dna:
+      palette_ratio: "45% 做旧锤打真金箔流光与暖麻纸底(#D4AF5A / #E5D4B3)，35% 天然矿物石青、孔雀绿与朱砂红(#276678 / #3E8E7E / #C84B31)，20% 细腻工笔游丝墨线与月白荷瓣"
+      surface_material: "粗糙可见的天然矿物岩彩颗粒、斑驳氧化龟裂的真金箔金属微光、细密工笔白描线与温润麻纸/壁画底肌理"
+      character_form: "典雅端庄的古典东方仕女、飞天与工笔青鸟花木，飘带与花瓣极具流线韵律"
+    motion_physics:
+      fps_feel: "24fps 典雅从容的舞动与微动节拍，金箔随光流转闪烁、丝绸飘带破壁舒展、青鸟轻振羽翼"
+      acting_style: "东方美学展演、飞天起舞、花鸟意境与文旅/国潮高定短片"
+    camera_grammar:
+      preferred: ["平稳典雅横移展开壁画长卷", "缓慢推近捕捉金箔微光与眼眸微动", "飘带环绕引导镜头衔接"]
+      avoid_patterns: ["避免强烈 3D 透视投影破坏平面装饰美感", "避免现代街头光影"]
+    audio_dna: "敦煌琵琶轮指、编钟清响、丝绸轻拂、清脆鸟鸣配恢弘典雅东方民乐"
+    first_frame_template: "16:9 museum-grade Eastern decorative mineral-pigment and gold-foil 2D animation still, serene classical Eastern maiden in an indigo lotus-patterned robe gazing at a vibrant kingfisher amid ivory lotuses before a large mottled antique gold-leaf disc, fine tapered gongbi ink outlines, granular malachite green and mineral lapis pigments, textured metallic gold sheen and subtle hemp-paper grain, zero text or stamps"
+    kling45_guardrails:
+      - "禁用乱码题跋与印章；光感靠金箔表面微粒反光而非 3D 强阴影来表现"
+
+  - id: S18
+    name_zh: 东方几何史诗概念画（云间长桥风）
+    name_en: Oriental Geometric Epic Concept Art
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Nana 3
+    recommended_engine: E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 低饱和青灰岩壁与层叠丁香雾岚(#6A7B8B / #B8B2C2)，30% 温柔暮霞尘粉天空与云海(#DFB4B6)，15% 远征小队暗红披风/素面红旗焦点(#B63E3A)"
+      surface_material: "棱角分明的折面几何山崖块面、极简克制轮廓线、细腻哑光水粉纸纹叠加极强空气透视层次"
+      character_form: "微小而坚毅的披风旅人/商队剪影，以 1:20 极端尺度差反衬宏大古建、长桥与瀑布绝壁"
+    motion_physics:
+      fps_feel: "24fps 宏阔沉稳的电影大景移动，云海漫过绝壁、长桥风旗猎猎、瀑布遥坠无声生威"
+      acting_style: "史诗远征启程、东方奇幻世界观建立、宏大旅途转场"
+    camera_grammar:
+      preferred: ["超广角宏大推进掠过前景暗岩", "贴近长桥队列缓慢横移拉出深渊尺度", "高空缓慢拉升展露云间古城"]
+      avoid_patterns: ["避免人物怼脸大特写削弱史诗尺度", "避免杂乱高饱和荧光色彩"]
+    audio_dna: "旷远山谷疾风、旗帜猎猎、遥远瀑布轰鸣配深沉大提琴、低音号角与民族打击乐"
+    first_frame_template: "16:9 grand stylized Eastern fantasy 2D animated film concept still, tiny caravan of cloaked travelers carrying a plain crimson banner crossing a soaring narrow suspension bridge toward a towering ancient mountain citadel, faceted angular polygonal cliff faces with minimal outlines, layered misty twilight atmospheric depth in muted slate-blue, sage-grey, dusty rose-pink sky, and lilac fog with white waterfalls, dramatic scale contrast, zero text"
+    kling45_guardrails:
+      - "战旗与商队旗帜显式声明“纯红素面无字旗”，防止风吹旗面长出扭曲假汉字"
+
+  - id: S19
+    name_zh: 罗小黑 / 现代 2D 治愈都市国漫风
+    name_en: Modern Clean Healing 2D Chinese Animation
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Style Image Niji 8 / Oii Nana 3
+    recommended_engine: E1-零站桩贴身肉搏引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "55% 清爽阳光草木绿与通透午后晴空(#7CC47F / #7AB8E8)，30% 温暖瓦片暖橘与明快校园服色块(#F2C94C / #E88B5A)，15% 圆润深褐柔线与干净纯色阴影"
+      surface_material: "简洁圆润的均匀深棕色手绘线条、极致清爽通透的平涂色块、轻快无压迫感的现代城市绿地与阳光蓝天"
+      character_form: "讨喜轻盈的圆润少年与机灵黑猫/萌宠比例，动作弹性极佳、表情软萌有灵气"
+    motion_physics:
+      fps_feel: "24fps 极其丝滑轻盈的流畅作画，擅长屋顶跑酷、猫咪跃肩、干脆利落的无伤趣味切磋"
+      acting_style: "都市奇幻萌宠日常、轻快热血跑酷、治愈温情短剧"
+    camera_grammar:
+      preferred: ["轻快平视横移跟拍屋顶跃行", "俏皮近景抓拍人猫神同步反应", "阳光蓝天下丝滑流畅动作连切"]
+      avoid_patterns: ["避免阴郁暗黑重影", "避免过度繁复写实纹理拖慢轻盈感"]
+    audio_dna: "轻快清脆脚步、可爱猫叫、微风鸟鸣配明朗木吉他、马林巴琴与清新都市流行"
+    first_frame_template: "16:9 charming modern Chinese 2D healing urban-fantasy animation still, lively young boy with a sleek black cat perched on his shoulder leaping across sunlit terracotta tiled rooftops overlooking a lush green park and bright afternoon clouds, smooth clean rounded dark-brown lineart, refreshing flat cel-shaded colors in mint green, warm sky blue, and sunshine yellow, fluid lighthearted appeal, zero text"
+    kling45_guardrails:
+      - "线条越简洁越容易保持全程高帧率流畅不崩脸，适合高频连载人宠短片"
+
+  - id: S20
+    name_zh: 彩玻背光皮影 / 剪影剪纸风（夜之传说）
+    name_en: Backlit Stained-Glass Silhouette Cutout
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Oii Image 2.6 Pro
+    recommended_engine: E4-冷面中轴横移引擎 / E3-单动线一镜到底引擎
+    visual_dna:
+      palette_ratio: "45% 精致纯黑镂空雕花剪影(#080A09)，45% 背光打透的高饱和宝石彩玻渐变（翡翠绿 #42A858、琥珀金 #EBA832、皇家蓝 #3864C8），10% 细腻镂空透光边线"
+      surface_material: "刀刻般极其精细的纯黑剪纸雕花轮廓与镂空纹样，背景为通透发光彩色琉璃幕布，强烈剧场正负形对比"
+      character_form: "仅凭精致侧脸轮廓、发饰、狐尾与肢体剪影演戏，天生彻底规避五官崩脸风险"
+    motion_physics:
+      fps_feel: "24fps 优雅的皮影戏偶节拍，关节起落舒展如剧场影戏，伴随彩玻背光缓缓流转变色"
+      acting_style: "民间神话传说、东方志怪童话、舞台寓言与高审美文化短片"
+    camera_grammar:
+      preferred: ["正面平拍剧场宽银幕舞台构图", "平稳横向平移切换不同彩玻色幕场景", "慢推剪影双人对视轮廓"]
+      avoid_patterns: ["避免正面大脸打强光破坏纯黑剪影", "避免晃动手持广角"]
+    audio_dna: "神秘空灵的拨弦乐、风铃、轻微纸张与影杆细响配古典童话室内乐"
+    first_frame_template: "16:9 theatrical backlit silhouette paper-cut animation still, intricate pitch-black filigree paper-cut silhouettes (#080A09) of a graceful fox spirit and an ancient gnarled pine tree performing on a layered shadow stage, radiant glowing jewel-toned stained-glass light backdrop shifting from emerald green (#42A858) and amber gold (#EBA832) to deep royal sapphire (#3864C8), razor-crisp positive-negative theatrical contrast, zero text"
+    kling45_guardrails:
+      - "所有角色明确使用侧影或四分之三剪影轮廓演戏，故事张力最高且永不崩脸"
+
+  - id: S21
+    name_zh: 怪化猫浮世绘和纸拼贴风
+    name_en: Mononoke Ukiyo-e Washi Paper Collage
+    status: ready
+    best_input_mode: single_first_frame
+    recommended_image_model: Oii MJ v9 / Style Image Niji 8
+    recommended_engine: E2-无缝匹配转场引擎 / E4-冷面中轴横移引擎
+    visual_dna:
+      palette_ratio: "40% 满铺浮世绘深靛蓝与墨黑底色(#101924)，40% 华丽朱红(#C42A1E)、松石青(#3B8E88)与鎏金(#D4AC2E)繁复纹样拼贴，20% 全屏覆盖的静态粗糙和纸纤维底纹"
+      surface_material: "全屏锁定静态和纸纤维肌理、日本木版画扁平图案拼贴彻底消解三维纵深、繁复华丽的和服几何纹样与浮空屏风灯笼"
+      character_form: "妖冶神秘的古典浮世绘瘦削比例，锐利丹凤眼与精致花钿彩妆，周身环绕几何祥云纸符"
+    motion_physics:
+      fps_feel: "24fps 诡谲迷离的舞台律动，静态和纸底纹不动而内部人物与折扇、屏风如万花筒般切换翻转"
+      acting_style: "民俗怪谈推理、神秘除妖对峙、极端前卫国潮/和风艺术短片"
+    camera_grammar:
+      preferred: ["万花筒式对称平拍推进", "折扇或屏风遮挡瞬间切换空间花纹", "极近特写凝视神秘眼眸与符纸"]
+      avoid_patterns: ["避免普通写实 3D 透视纵深", "避免在符纸上写可读汉字"]
+    audio_dna: "三味线急拨、清脆铜铃、木屐轻叩、纸门骤拉声配诡谲前卫打击乐"
+    first_frame_template: "16:9 surreal theatrical traditional woodblock-print and washi paper collage 2D anime still, mysterious kimono-clad apothecary standing inside a swirling kaleidoscope hallway of floating folding screens and red paper lanterns, static continuous fibrous textured washi paper grain overlaid across the entire frame, flat woodblock decorative pattern collage flattening spatial depth, rich gold-leaf (#D4AC2E), vermilion red (#C42A1E), turquoise (#3B8E88), and deep indigo (#101924) motifs, zero text"
+    kling45_guardrails:
+      - "所有漂浮符纸与灯笼显式声明“纯抽象几何波纹与花鸟纹饰，无可读汉字或假名”"

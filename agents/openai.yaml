@@ -1,0 +1,6 @@
+interface:
+  display_name: "可灵 4.5 画风导演（50 强风格库）"
+  short_description: "面向可灵 4.5 Preview 的 50 种纯风格化动画画风库与 3–45 秒视频提示词导演 Skill（MIT 开源）"
+  default_prompt: "使用 kling45-style-director，帮我用 S22 蜘蛛侠平行宇宙美漫网点 2.5D 拍一段 30 秒的雨夜赶末班地铁跑酷反转喜剧。"
+policy:
+  allow_implicit_invocation: true
